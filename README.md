@@ -23,5 +23,6 @@ uv run --no-project --with playwright python test_site.py --final
 - **Distance:** `site-src/ballistics.py` runs a standard G7 trajectory. It lands within 20 fps of Federal's published table for its 77gr load out to 500 yards, and `build.py` stops if that ever drifts.
 - **Effective distance:** how far 77gr OTM stays above 2,100 fps.
 - **Hits an 8 in circle to:** how far the expected group still fits an 8 inch circle.
+- **Weight and length:** estimates with every listed part on the gun, suppressor included, stock in and no magazine. They will not match a maker's bare-rifle spec.
 - **Prices:** checked December 29, 2026, before tax, shipping and transfer.
 - **Pictures:** AI renders made from real product photos. Scale is checked against the two receiver pins, which sit 6.375 inches apart on every AR-15.

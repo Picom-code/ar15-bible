@@ -1,4 +1,5 @@
 {
+ "about_the_numbers": "weight_lb and length_in are for the finished gun: every listed part, suppressor on, stock in, no magazine. Do not compare them with a bare rifle's spec.",
  "first": "charles",
  "g7_bc": 0.188,
  "effective": {
@@ -6,7 +7,7 @@
   "floor_fps": 2100,
   "cap_yd": 600
  },
- "foot": "Accuracy and speed are what each gun should do with 77gr OTM, based on published tests where they exist, not measured on these guns. Effective distance is how far that bullet stays above 2,100 fps. Published minimums run from about 2,000 to 2,250 fps, and at 2,250 these distances drop by about 70 yards. Weights and lengths are estimates. The sight view shows the middle of what you would see, at true scale. Pictures are AI renders made from real product photos. Prices checked Dec 29, 2026.",
+ "foot": "Accuracy and speed are what each gun should do with 77gr OTM match ammo, based on published tests where they exist, not measured on these guns. Effective distance is how far that bullet stays above 2,100 fps. Published minimums run from about 2,000 to 2,250 fps, and at 2,250 these distances drop by about 70 yards. Weights and lengths are estimates. The sight view shows the middle of what you would see, at true scale. Pictures are AI renders made from real product photos. Prices checked Dec 29, 2026.",
  "budget": [
   {
    "label": "$1,000",
@@ -820,7 +821,7 @@
      "https://www.americas1stfreedom.org/content/daniel-defense-ddm4v7-pro-reviewed"
     ]
    ],
-   "weight_lb": 10.8,
+   "weight_lb": 10.7,
    "length_in": 38.0,
    "optic": {
     "name": "Vortex Strike Eagle",
@@ -1341,7 +1342,7 @@
      "https://www.americas1stfreedom.org/content/daniel-defense-ddm4v7-pro-reviewed"
     ]
    ],
-   "weight_lb": 10.5,
+   "weight_lb": 10.3,
    "length_in": 38.0,
    "optic": {
     "name": "EOTech Vudu",

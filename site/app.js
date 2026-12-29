@@ -20,12 +20,12 @@ $('#ladder-proven').innerHTML = D.proven.map(rung).join('');
 
 // ---------- build view ----------
 const STATS = [
-  {k: 'moa', name: 'Accuracy', unit: 'MOA', lo: 4, hi: .8, good: -1, show: one, why: 'Group size at 100 yards. 1 MOA is about 1 inch, so lower is better.'},
+  {k: 'moa', name: 'Accuracy', unit: 'MOA', lo: 4, hi: .8, good: -1, show: one, why: 'Group size at 100 yards with 77gr match ammo. 1 MOA is about 1 inch, so lower is better.'},
   {k: 'hold', name: 'Hits an 8-inch circle to', unit: 'yd', lo: 0, hi: 600, good: 1, show: v => String(Math.round(v)) + (v >= D.cap ? '+' : ''), why: 'How far out the whole group still fits inside 8 inches.'},
   {k: 'eff', name: 'Effective distance', unit: 'yd', lo: 0, hi: 320, good: 1, show: v => String(Math.round(v)), why: 'How far the bullet stays fast enough to work as designed: 2,100 feet per second.'},
   {k: 'mv', name: 'Bullet speed', unit: 'fps', lo: 2100, hi: 2850, good: 1, show: v => Math.round(v).toLocaleString('en-US'), why: 'Feet per second as it leaves the barrel. Longer barrels are faster.'},
   {k: 'lb', name: 'Weight', unit: 'lb', lo: 11, hi: 5, good: -1, show: one, why: 'Estimated, with every part on this list and no magazine.'},
-  {k: 'len', name: 'Length', unit: 'in', lo: 46, hi: 24, good: -1, show: one, why: 'Suppressor on, stock all the way in.'}
+  {k: 'len', name: 'Length with suppressor', unit: 'in', lo: 46, hi: 24, good: -1, show: one, why: 'Estimated, with the stock pushed all the way in.'}
 ];
 const gap = (s, d) => s.k === 'mv' ? Math.round(d).toLocaleString('en-US') : s.k === 'hold' || s.k === 'eff' ? String(Math.round(d)) : one(d);
 const fill = (s, v) => Math.max(4, Math.min(100, 100 * (v - s.lo) / (s.hi - s.lo)));
@@ -36,7 +36,7 @@ function drawBuild() {
   $('#total').textContent = money(b.total); $('#total-note').textContent = 'before tax, shipping and gun shop fees';
   $('#render-note').textContent = b.renderNote || '';
   $('#parts-sub').textContent = prev ? `Upgrades from ${from}` : '';
-  $('#stats-sub').textContent = prev ? `Compared with ${from}` : 'With 77gr OTM';
+  $('#stats-sub').textContent = prev ? `Compared with ${from}` : 'With 77gr match ammo';
   $('#parts').innerHTML = b.parts.map(p => {
     const name = p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a>` : `<span class="nm">${esc(p.name)}</span>`;
     const tag = p.change === 'up' ? '<span class="up">Upgrade</span>' : p.change === 'new' ? '<span class="up">Added</span>' : '';
