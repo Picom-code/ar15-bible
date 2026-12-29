@@ -1,0 +1,1303 @@
+{
+ "meta": {
+  "subject": "77gr OTM 5.56 (Mk262 type) expected performance inputs for the AR15 Bible",
+  "compiled": "2026-12-29",
+  "units": {
+   "velocity": "fps",
+   "barrel_in": "inches",
+   "group": "MOA",
+   "bc": "G7"
+  },
+  "method_note": "All velocities are published muzzle (or corrected-to-muzzle) averages. 'confidence' is high (instrumented, >=10-shot strings, named publisher), medium (instrumented but few strings, or forum post with shot-by-shot data), low (snippet, anecdote, or unspecified barrel).",
+  "status": "complete"
+ },
+ "velocities": [
+  {
+   "ammo": "IMI 77gr Razor Core",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 10.0,
+   "fps": 2349,
+   "shots": 10,
+   "strings": 1,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "556 Time (YouTube)",
+   "method": "ProChrono, ~10-12 ft",
+   "url": "https://youtube.com/watch?v=0YJbpPCc2VM",
+   "confidence": "medium",
+   "note": "10-inch barrel; shot string published in description"
+  },
+  {
+   "ammo": "Black Hills 5.56 77gr OTM (Mk262 type)",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 10.5,
+   "fps": 2360,
+   "shots": null,
+   "strings": null,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "ar15.com forum member (quoted)",
+   "method": "chronograph",
+   "url": "https://ar15.com/forums/t_3_16/363223_Effective_Range_of_75gr_or_77gr_5_56_from_a_10_5andamp__34__Barrel.html",
+   "confidence": "low",
+   "note": "Snippet: 'Actual chronographs of MK262 have shown the muzzle velocity to be approximately 2360 FPS from a 10.5 inch barrel'"
+  },
+  {
+   "ammo": "Black Hills MK262 Mod 1",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 10.5,
+   "fps": 2420,
+   "shots": null,
+   "strings": null,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "ar15.com compiled defensive-ammo list",
+   "method": "unspecified",
+   "url": "https://thefiringline.com/forum/threads/detailed-list-of-223-5-56-defense-rounds-specs-for-10-5-inch-barrels.591633",
+   "confidence": "low",
+   "note": "Secondary compilation for 10.5in barrels, 'approx'"
+  },
+  {
+   "ammo": "Black Hills 77gr TMK",
+   "bullet": "77gr TMK",
+   "barrel_in": 10.5,
+   "fps": 2410,
+   "shots": null,
+   "strings": null,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "ar15.com compiled defensive-ammo list",
+   "method": "unspecified",
+   "url": "https://thefiringline.com/forum/threads/detailed-list-of-223-5-56-defense-rounds-specs-for-10-5-inch-barrels.591633",
+   "confidence": "low",
+   "note": "Secondary compilation; expansion threshold 1900 fps listed"
+  },
+  {
+   "ammo": "Black Hills 5.56 77gr TMK",
+   "bullet": "77gr TMK",
+   "barrel_in": 11.5,
+   "fps": 2446,
+   "shots": 10,
+   "strings": 1,
+   "suppressed": false,
+   "temp_f": 62,
+   "measured_by": "ar15.com member (Noveske 11.5 stainless switchblock)",
+   "method": "chronograph at 12 ft, 10-shot average",
+   "url": "https://www.ar15.com/forums/ar-15/Black-Hills-77gr-TMK-vs-Creedmoor-Sports-77gr-TMK-How-they-compare-in-an-11-5-SBR/16-718409",
+   "confidence": "high",
+   "note": "Full shot string and SD (10.5) published; Creedmoor Sports 77 TMK same rifle 2349 fps"
+  },
+  {
+   "ammo": "AAC 77gr OTM (AMU load)",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 11.5,
+   "fps": 2444,
+   "shots": 10,
+   "strings": 1,
+   "suppressed": false,
+   "temp_f": 51,
+   "measured_by": "m4carbine.net member (Daniel Defense 11.5 CHF)",
+   "method": "chronograph",
+   "url": "https://m4carbine.net/t/barrel-velocity-question/267518",
+   "confidence": "medium",
+   "note": "Same rifle: PMC X-Tac 62gr 2622 fps, 75gr handload 2396 fps; 51F, 29% RH"
+  },
+  {
+   "ammo": "Mk262 (Black Hills type)",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 11.5,
+   "fps": 2476,
+   "shots": null,
+   "strings": null,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "ar15.com member",
+   "method": "chronograph",
+   "url": "https://ar15.com/forums/t_3_16/786868_NAS3-77-grain-ammo.html",
+   "confidence": "low",
+   "note": "Listed alongside 12/14.5/16/18/20 inch Mk262 figures in same post"
+  },
+  {
+   "ammo": "AAC 77gr OTM (black/yellow box)",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 11.5,
+   "fps": 2465,
+   "shots": 10,
+   "strings": null,
+   "suppressed": true,
+   "temp_f": null,
+   "measured_by": "Reddit r/LewisMachineTool users (two 11.5 guns)",
+   "method": "Garmin Xero",
+   "url": "https://reddit.com/r/LewisMachineTool/comments/1iyd9qg/specwar_velocity",
+   "confidence": "low",
+   "note": "Two rifles: 2411 and 2519 fps (avg 2465), Polo K suppressors, >=10-shot groups"
+  },
+  {
+   "ammo": "Black Hills 77gr OTM (red box)",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 12.5,
+   "fps": 2649,
+   "shots": 75,
+   "strings": 3,
+   "suppressed": true,
+   "temp_f": null,
+   "measured_by": "ar15.com member (Criterion 12.5 CORE barrel)",
+   "method": "Garmin Xero",
+   "url": "https://ar15.com/forums/t_3_16/785875_12-5-criterion-and-garmin-velocity-dump.html",
+   "confidence": "medium",
+   "note": "3 strings of 25 rounds, SD 21, ES 68. Hot barrel; same session BH 69 TMK 2700 fps"
+  },
+  {
+   "ammo": "AAC 77gr OTM (AMU load)",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 12.5,
+   "fps": 2493,
+   "shots": 10,
+   "strings": 1,
+   "suppressed": false,
+   "temp_f": 51,
+   "measured_by": "m4carbine.net member (Centurion 12.5 CHF)",
+   "method": "chronograph",
+   "url": "https://m4carbine.net/t/barrel-velocity-question/267518",
+   "confidence": "medium",
+   "note": "Same rifle 75gr handload 2465 fps, PMC 62gr 2724 fps"
+  },
+  {
+   "ammo": "IMI 77gr Razor Core",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 12.5,
+   "fps": 2466,
+   "shots": 10,
+   "strings": null,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "Reddit user (Noveske 12.5, d.wilson converted)",
+   "method": "chronograph",
+   "url": "https://reddit.com/r/LewisMachineTool/comments/1iyd9qg/specwar_velocity",
+   "confidence": "low",
+   "note": "Same gun AAC 77 SMK 2454 fps"
+  },
+  {
+   "ammo": "AAC 77gr OTM",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 12.0,
+   "fps": 2378,
+   "shots": null,
+   "strings": null,
+   "suppressed": true,
+   "temp_f": null,
+   "measured_by": "ar15.com member",
+   "method": "chronograph",
+   "url": "https://ar15.com/forums/t_3_16/786868_NAS3-77-grain-ammo.html",
+   "confidence": "low",
+   "note": "12-inch barrel, suppressor mounted; slower than unsuppressed Mk262 in same post"
+  },
+  {
+   "ammo": "Black Hills 77gr SMK (Mk262 type)",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 13.9,
+   "fps": 2525,
+   "shots": null,
+   "strings": null,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "Reddit r/LeadAndSteel user (ARC 13.9 barrel)",
+   "method": "chronograph",
+   "url": "https://reddit.com/r/LeadAndSteel/comments/1jpytdq/arc_139_77_grain_velocity",
+   "confidence": "low",
+   "note": "Single user report, '~2525 fps'; only direct 13.9 data found"
+  },
+  {
+   "ammo": "IMI 77gr Razor Core",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 14.5,
+   "fps": 2689,
+   "shots": 10,
+   "strings": 1,
+   "suppressed": false,
+   "temp_f": 70,
+   "measured_by": "TFB / Nathaniel (Criterion 14.5 chrome-lined 1:8, .223 Wylde)",
+   "method": "Magnetospeed V3 (rail mount), ammo conditioned 70F",
+   "url": "https://www.thefirearmblog.com/blog/2017/12/26/big-freakin-cartridge-test-001-imi-77gr-razor-core-5-56x45mm-14-5-barrel-accuracy",
+   "confidence": "high",
+   "note": "SD 29.9, ES 93; author flags possible rail-mount artifact"
+  },
+  {
+   "ammo": "Black Hills 5.56 77gr OTM",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 14.5,
+   "fps": 2660,
+   "shots": 5,
+   "strings": 1,
+   "suppressed": false,
+   "temp_f": null,
+   "measured_by": "ar15.com member (Colt 14.5 SOCOM barrel)",
+   "method": "chronograph",
+   "url": "https://www.ar15.com/forums/ar-15/-/16-660377",
+   "confidence": "medium",
+   "note": "Same barrel BH 77 TMK 2627.4 fps"
+  },
+  {
+   "ammo": "Black Hills 77gr TMK",
+   "bullet": "77gr TMK",
+   "barrel_in": 14.5,
+   "fps": 2589.4,
+   "shots": 10,
+   "strings": null,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "TFB / Andrew (Daniel Defense and BCM lightweight hammer-forged chrome-lined barrels)",
+   "method": "chronograph",
+   "url": "https://www.thefirearmblog.com/blog/2015/06/09/black-hills-77-grain-tipped-matchking-precision-5-56mm-ammo",
+   "confidence": "high",
+   "note": "Stated as average of the two 14.5in carbine barrels tested"
+  },
+  {
+   "ammo": "IMI 77gr Razor Core",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 14.5,
+   "fps": 2591,
+   "shots": null,
+   "strings": null,
+   "suppressed": false,
+   "temp_f": null,
+   "measured_by": "ar15.com member (Colt M4A1 14.5 M4 barrel)",
+   "method": "chronograph",
+   "url": "https://ar15.com/forums/t_3_16/787778_Blackarc-Ammunition-77-grain-262A.html",
+   "confidence": "medium",
+   "note": "Same rifle BlackArc 262A 2684 fps"
+  },
+  {
+   "ammo": "Mk262 (Black Hills type)",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 14.5,
+   "fps": 2625,
+   "shots": null,
+   "strings": null,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "ar15.com member",
+   "method": "chronograph",
+   "url": "https://ar15.com/forums/t_3_16/786868_NAS3-77-grain-ammo.html",
+   "confidence": "low",
+   "note": "Same post: 11.5in 2476, 16in 2728, 18in 2721"
+  },
+  {
+   "ammo": "AAC 77gr OTM",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 14.5,
+   "fps": 2700,
+   "shots": null,
+   "strings": null,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "ar15.com member (Criterion 14.5 CORE)",
+   "method": "chronograph",
+   "url": "https://ar15.com/forums/t_3_16/785875_12-5-criterion-and-garmin-velocity-dump.html",
+   "confidence": "low",
+   "note": "Forum comment, 'shoots AAC 77 OTM around 2700 fps'; that barrel described as unusually fast"
+  },
+  {
+   "ammo": "IMI 77gr Razor Core",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 16.1,
+   "fps": 2730,
+   "shots": 10,
+   "strings": 1,
+   "suppressed": false,
+   "temp_f": 70,
+   "measured_by": "TFB / Nathaniel (Colt 16.1 chrome-lined barrel)",
+   "method": "Magnetospeed V3, ammo conditioned 70F",
+   "url": "https://thefirearmblog.com/blog/2017/12/27/big-freakin-cartridge-test-002-imi-77gr-razor-core-5-56x45mm-16-20-barrels",
+   "confidence": "high",
+   "note": "Avg 2,730 derived from published 10-shot string (2,690-2,765)"
+  },
+  {
+   "ammo": "IMI 77gr Razor Core",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 16.0,
+   "fps": 2727,
+   "shots": 10,
+   "strings": 1,
+   "suppressed": false,
+   "temp_f": null,
+   "measured_by": "556 Time (YouTube)",
+   "method": "ProChrono, ~10-12 ft",
+   "url": "https://youtube.com/watch?v=0YJbpPCc2VM",
+   "confidence": "medium",
+   "note": "Full shot string in description, SD 20"
+  },
+  {
+   "ammo": "AAC 77gr OTM",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 16.0,
+   "fps": 2635,
+   "shots": null,
+   "strings": null,
+   "suppressed": false,
+   "temp_f": null,
+   "measured_by": "ar15.com member (16in Criterion)",
+   "method": "LabRadar",
+   "url": "https://ar15.com/forums/t_3_16/785875_12-5-criterion-and-garmin-velocity-dump.html",
+   "confidence": "low",
+   "note": "Forum comment: '2620-2650 FPS in my 16in Criterion', 35-60F"
+  },
+  {
+   "ammo": "AAC 77gr OTM",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 16.0,
+   "fps": 2525,
+   "shots": 30,
+   "strings": 3,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "YouTube lot test (Garmin Xero C1)",
+   "method": "Garmin Xero C1",
+   "url": "https://youtube.com/watch?v=nqSj3D1i3O0",
+   "confidence": "low",
+   "note": "30 shots across 3 lots, SD 72, ES 212 - lot-to-lot spread, not barrel-limited"
+  },
+  {
+   "ammo": "Black Hills 77gr OTM",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 16.0,
+   "fps": 2592,
+   "shots": null,
+   "strings": null,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "ar15.com member (table of 77gr factory loads)",
+   "method": "chronograph",
+   "url": "https://ar15.com/forums/AR-15/School-me-on-77-gr-IMI-bulk-ammo-with-Sierra-Matchking-HPBT-loads/16-671865",
+   "confidence": "medium",
+   "note": "Older LC14 lot, ES 21; same table BH TMK 2636, IMI 2726, CBC 2577-2640"
+  },
+  {
+   "ammo": "Black Hills 77gr TMK",
+   "bullet": "77gr TMK",
+   "barrel_in": 16.0,
+   "fps": 2698,
+   "shots": null,
+   "strings": null,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "pistol-forum member (Sionics 16 mid-length)",
+   "method": "chronograph",
+   "url": "https://pistol-forum.com/printthread.php?pp=10&t=57908",
+   "confidence": "low",
+   "note": "Forum post, IMI 2783 fps and CBC 2720 fps same rifle"
+  },
+  {
+   "ammo": "Mk262 (Black Hills type)",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 16.0,
+   "fps": 2728,
+   "shots": null,
+   "strings": null,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "ar15.com member",
+   "method": "chronograph",
+   "url": "https://ar15.com/forums/t_3_16/786868_NAS3-77-grain-ammo.html",
+   "confidence": "low",
+   "note": "Paired with 14.5in 2625 and 18in 2721 in same post"
+  },
+  {
+   "ammo": "Mk262 / IMI 77gr / Black Hills 77gr OTM",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 16.0,
+   "fps": 2682,
+   "shots": null,
+   "strings": null,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "Reddit r/Mk12Mod0 user",
+   "method": "chronograph",
+   "url": "https://reddit.com/r/Mk12Mod0/comments/1ih63vf/realistic_bullet_velocity",
+   "confidence": "low",
+   "note": "Reported as '2675-2690 fps' for all three loads in 16in"
+  },
+  {
+   "ammo": "IMI 77gr Razor Core",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 18.0,
+   "fps": 2779,
+   "shots": null,
+   "strings": null,
+   "suppressed": false,
+   "temp_f": null,
+   "measured_by": "ar15.com member (Criterion CORE 18)",
+   "method": "chronograph",
+   "url": "https://ar15.com/forums/t_3_16/787778_Blackarc-Ammunition-77-grain-262A.html",
+   "confidence": "medium",
+   "note": "SD 8, ES 31; same rifle 1.2in 10-shot group with BlackArc, 2.2in with IMI at 107 yd"
+  },
+  {
+   "ammo": "Black Hills Mk262 77gr OTM",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 18.0,
+   "fps": 2797,
+   "shots": null,
+   "strings": null,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "Small Arms Review (IWI Zion-15 SPR)",
+   "method": "chronograph",
+   "url": "https://smallarmsreview.com/iwi-zion-15-special-purpose-rifle-spr-great-ideas-never-fade-away",
+   "confidence": "medium",
+   "note": "Table 'Avg FPS' 2797 for Mk262 in the IWI SPR; SIG 77 OTM 2672 fps same rifle"
+  },
+  {
+   "ammo": "Black Hills 5.56 77gr TMK",
+   "bullet": "77gr TMK",
+   "barrel_in": 18.0,
+   "fps": 2712.5,
+   "shots": 10,
+   "strings": null,
+   "suppressed": false,
+   "temp_f": null,
+   "measured_by": "TFB / Andrew (Rainier Arms Select Medcon 18, mid-length)",
+   "method": "chronograph",
+   "url": "https://www.thefirearmblog.com/blog/2015/06/09/black-hills-77-grain-tipped-matchking-precision-5-56mm-ammo",
+   "confidence": "high",
+   "note": "Second 18in rifle in test was a BCM Mk12 SPR with Krieger stainless heavy barrel"
+  },
+  {
+   "ammo": "Mk262 (Black Hills type)",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 18.0,
+   "fps": 2721,
+   "shots": null,
+   "strings": null,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "ar15.com member",
+   "method": "chronograph",
+   "url": "https://ar15.com/forums/t_3_16/786868_NAS3-77-grain-ammo.html",
+   "confidence": "low",
+   "note": "Same post 16in 2728, 14.5in 2625"
+  },
+  {
+   "ammo": "AAC 77gr OTM",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 18.0,
+   "fps": 2700,
+   "shots": null,
+   "strings": null,
+   "suppressed": null,
+   "temp_f": null,
+   "measured_by": "ar15.com member (18in White Oak Armament)",
+   "method": "chronograph",
+   "url": "https://ar15.com/forums/t_3_16/785875_12-5-criterion-and-garmin-velocity-dump.html",
+   "confidence": "low",
+   "note": "Forum comment, 'around 2700 fps'"
+  },
+  {
+   "ammo": "IMI 77gr Razor Core",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 20.0,
+   "fps": 2822,
+   "shots": 10,
+   "strings": 1,
+   "suppressed": false,
+   "temp_f": 70,
+   "measured_by": "TFB / Nathaniel (20in FN chrome-lined CHF)",
+   "method": "Magnetospeed V3, ammo conditioned 70F",
+   "url": "https://thefirearmblog.com/blog/2017/12/27/big-freakin-cartridge-test-002-imi-77gr-razor-core-5-56x45mm-16-20-barrels",
+   "confidence": "high",
+   "note": "Anchor point for interpolation at the long end; SD 18"
+  },
+  {
+   "ammo": "Black Hills 5.56 MK262 Mod 1",
+   "bullet": "77gr OTM (SMK)",
+   "barrel_in": 20.0,
+   "fps": 2848,
+   "shots": 10,
+   "strings": 1,
+   "suppressed": false,
+   "temp_f": 79,
+   "measured_by": "M4Carbine.net / Molon (20in Colt barrel)",
+   "method": "Oehler 35P",
+   "url": "https://m4carbine.net/t/range-report-black-hills-mk262-mod-1/257774",
+   "confidence": "high",
+   "note": "SD 10, CV 0.35%"
+  },
+  {
+   "ammo": "Black Hills 77gr TMK",
+   "bullet": "77gr TMK",
+   "barrel_in": 20.0,
+   "fps": 2808,
+   "shots": 10,
+   "strings": 1,
+   "suppressed": false,
+   "temp_f": 72,
+   "measured_by": "M4Carbine.net / Molon (20in Colt barrel)",
+   "method": "Oehler 35P",
+   "url": "https://m4carbine.net/t/range-report-black-hills-77-grain-tipped-matchking/266977",
+   "confidence": "high",
+   "note": "SD 14"
+  }
+ ],
+ "velocity_consensus": {
+  "method": "Per barrel length, take the median of the published averages listed above (5.56 77gr OTM/TMK, Mk262 type). low/high are the min and max of those same per-source averages (not of individual shots, so a two-gun report counts as one entry). 13.7-13.9 has only one weak direct point (2525 fps, Reddit), so its figure is the midpoint of a 12.5->14.5 interpolation (~2585 at 13.9) and that direct report, rounded to 2550, with both ends shown. 10.3-10.5 is the median of 4 entries of which 2 are secondary compilations; 12.5 is bimodal (a 2649 suppressed Criterion outlier against 2378-2493).",
+  "table": [
+   {
+    "barrel_in": "10.3-10.5",
+    "consensus_fps": 2385,
+    "low_fps": 2349,
+    "high_fps": 2420,
+    "basis": "direct",
+    "sources_used": 4,
+    "note": "2 of 4 entries are secondary compilations; the one instrumented 10in string is 2349"
+   },
+   {
+    "barrel_in": "11.5",
+    "consensus_fps": 2455,
+    "low_fps": 2444,
+    "high_fps": 2476,
+    "basis": "direct",
+    "sources_used": 4,
+    "note": "Individual rifle readings inside those averages ran 2411-2519"
+   },
+   {
+    "barrel_in": "12.5",
+    "consensus_fps": 2480,
+    "low_fps": 2378,
+    "high_fps": 2649,
+    "basis": "direct",
+    "sources_used": 4,
+    "note": "Bimodal: 2649 is a suppressed Criterion; 2378 is a 12in AAC lot; other two 2466-2493"
+   },
+   {
+    "barrel_in": "13.7-13.9",
+    "consensus_fps": 2550,
+    "low_fps": 2525,
+    "high_fps": 2585,
+    "basis": "interpolated",
+    "neighbours_used": [
+     "12.5 in consensus 2480",
+     "14.5 in consensus 2640"
+    ],
+    "direct_point": 2525,
+    "notes": "Linear 12.5->14.5 gives ~2585 at 13.9 and ~2565 at 13.7; single direct report 2525 (Reddit, ARC 13.9, Black Hills 77 SMK). Midpoint used."
+   },
+   {
+    "barrel_in": "14.5",
+    "consensus_fps": 2640,
+    "low_fps": 2589,
+    "high_fps": 2700,
+    "basis": "direct",
+    "sources_used": 6
+   },
+   {
+    "barrel_in": "16",
+    "consensus_fps": 2690,
+    "low_fps": 2525,
+    "high_fps": 2730,
+    "basis": "direct",
+    "sources_used": 8,
+    "note": "Excluding the 30-shot multi-lot AAC test (2525) and the old LC14 Black Hills lot (2592), the other six cluster 2682-2730"
+   },
+   {
+    "barrel_in": "18",
+    "consensus_fps": 2720,
+    "low_fps": 2700,
+    "high_fps": 2797,
+    "basis": "direct",
+    "sources_used": 5
+   }
+  ],
+  "anchor_20in": {
+   "consensus_fps": 2822,
+   "note": "20in published averages: IMI 2822 (TFB, 10-shot), BH Mk262 2848 and BH TMK 2808 (Molon, Oehler 35P). Not in the table above because no build uses 20in."
+  },
+  "delta_per_inch": {
+   "10.5_to_11.5": 70,
+   "11.5_to_12.5": 25,
+   "12.5_to_14.5": 160,
+   "14.5_to_16": 50,
+   "16_to_18": 30,
+   "note": "Gains are steep 10.5->11.5, flat 11.5->12.5 (the short-barrel data is noisy here), then ~80 fps/inch to 14.5 and ~25-40 fps/inch beyond. This is the pattern the published data shows."
+  },
+  "lead_model_check": {
+   "11.5in_assumed_2450": "holds (consensus 2455, four published averages 2444-2476)",
+   "16in_assumed_2600": "does NOT hold; ~90-100 fps low (consensus 2690; six of eight sources cluster 2682-2730)",
+   "18in_assumed_2670": "does NOT hold; ~50 fps low (consensus 2720, low 2700, high 2797)",
+   "bc_assumed_0.190": "slightly optimistic for the 77 SMK: Sierra publishes G7 0.182 (G1 0.372); Federal lists 0.188 G7 for its GMM 77 SMK load. 0.190 is 4% above Sierra's figure; use 0.182 for Mk262/OTM and 0.207 for TMK."
+  }
+ },
+ "accuracy": [
+  {
+   "rifle": "PSA Sabre-15",
+   "barrel": "16in FN chrome-lined, 1:7",
+   "ammo": "AAC 77gr OTM",
+   "shots_per_group": 5,
+   "groups": 6,
+   "distance_yd": 100,
+   "avg_moa": 1.25,
+   "best_moa": 0.92,
+   "shooter": "Ammoland (David Freeman)",
+   "url": "https://ammoland.com/2025/05/psa-sabre-ar-15-duty-grade-rifle-review",
+   "confidence": "high",
+   "note": "One group .92, one ~1.0, four in 1.2-1.3; 'capable of 1 MOA but I wouldn't call it a 1 MOA rifle'; 4x prism, front bag"
+  },
+  {
+   "rifle": "PSA Sabre-15",
+   "barrel": "14.5in chrome-lined (review gun)",
+   "ammo": "77gr SMK handload",
+   "shots_per_group": 5,
+   "groups": 1,
+   "distance_yd": 100,
+   "avg_moa": 1.6,
+   "best_moa": 1.6,
+   "shooter": "TFB 1000-round review",
+   "url": "https://thefirearmblog.com/blog/tfb-1-000-round-review-psa-sabre-15-duty-grade-or-don-t-y-grade-44816554",
+   "confidence": "medium",
+   "note": "Handload, 15x scope off truck hood; author says 1.5 MOA in a lightweight carbine is respectable"
+  },
+  {
+   "rifle": "PSA Sabre-15",
+   "barrel": "16in (user report)",
+   "ammo": "AAC 77gr SMK",
+   "shots_per_group": 10,
+   "groups": 4,
+   "distance_yd": 100,
+   "avg_moa": 1.6,
+   "best_moa": null,
+   "shooter": "Reddit r/PalmettoStateArms user",
+   "url": "https://reddit.com/r/PalmettoStateArms/comments/1iltdg8/100_yard_groups",
+   "confidence": "low",
+   "note": "1.5-1.75in groups; same ammo gave .75 MOA in his DDM4V7"
+  },
+  {
+   "rifle": "PSA PA-15 (nitride, 16in)",
+   "barrel": "16in 4150V CMV nitride, 1:7",
+   "ammo": "mixed 55gr ball",
+   "shots_per_group": 5,
+   "groups": 6,
+   "distance_yd": 100,
+   "avg_moa": 3.0,
+   "best_moa": null,
+   "shooter": "Pew Pew Tactical vs Sabre-15 comparison",
+   "url": "https://www.pewpewtactical.com/psa-pa-15-vs-sabre-15",
+   "confidence": "medium",
+   "note": "No 77gr match ammo used; 'typically hits about 3 MOA'. PSA's own 10-shot test gave 3 to 3.5 MOA"
+  },
+  {
+   "rifle": "PSA PA-15 (nitride, 11.5in)",
+   "barrel": "11.5in nitride",
+   "ammo": null,
+   "shots_per_group": null,
+   "groups": null,
+   "distance_yd": null,
+   "avg_moa": null,
+   "best_moa": null,
+   "shooter": null,
+   "url": null,
+   "confidence": "none",
+   "note": "No published 77gr group data found for the 11.5 nitride PA-15"
+  },
+  {
+   "rifle": "IWI Zion-15",
+   "barrel": "16in 1:8",
+   "ammo": "Nosler 77gr (plus 69gr FGMM, 55gr)",
+   "shots_per_group": 5,
+   "groups": 4,
+   "distance_yd": 100,
+   "avg_moa": 2.0,
+   "best_moa": 0.99,
+   "shooter": "Pew Pew Tactical",
+   "url": "http://www.pewpewtactical.com/iwi-zion-15-review",
+   "confidence": "medium",
+   "note": "Groups 'averaged around 2 MOA including flyers', best (Nosler 77) 'just under 1 inch'; shooter called flyers his own"
+  },
+  {
+   "rifle": "IWI Zion-15 SPR",
+   "barrel": "18in (SPR model)",
+   "ammo": "Black Hills Mk262 77gr OTM",
+   "shots_per_group": 5,
+   "groups": null,
+   "distance_yd": 100,
+   "avg_moa": 0.66,
+   "best_moa": 0.562,
+   "shooter": "Small Arms Review",
+   "url": "https://smallarmsreview.com/iwi-zion-15-special-purpose-rifle-spr-great-ideas-never-fade-away",
+   "confidence": "high",
+   "note": "Table: avg 5-shot .66in, best .562in; SIG 77 OTM avg .75/.5, Hornady 75 BTHP .75/.66. 2797 fps"
+  },
+  {
+   "rifle": "IWI Zion-15",
+   "barrel": "16in 1:8",
+   "ammo": "Black Hills 77gr MK262",
+   "shots_per_group": 3,
+   "groups": 1,
+   "distance_yd": 100,
+   "avg_moa": 1.0,
+   "best_moa": 1.0,
+   "shooter": "TheGunMag",
+   "url": "https://www.thegunmag.com/reasonable-rifle-iwis-zion-ar-15-semi-auto",
+   "confidence": "low",
+   "note": "3-shot group, single; BH 69 SMK .9in same test"
+  },
+  {
+   "rifle": "IWI Zion-15 SBR",
+   "barrel": "12.5in CHF chrome-moly",
+   "ammo": "Hornady 75gr TAP",
+   "shots_per_group": 5,
+   "groups": null,
+   "distance_yd": 100,
+   "avg_moa": 1.0,
+   "best_moa": 1.0,
+   "shooter": "On Target Magazine",
+   "url": "https://www.ontargetmagazine.com/2026/01/iwi-zion-15-sbr",
+   "confidence": "medium",
+   "note": "Best-of-test 1.00in with 75gr TAP, BH 69 SMK 1.17in; best-of-test figures, not averages"
+  },
+  {
+   "rifle": "Aero Precision M4E1 11.5 upper",
+   "barrel": "11.5in 1:7",
+   "ammo": "Sig Sauer 77gr OTM",
+   "shots_per_group": 5,
+   "groups": 1,
+   "distance_yd": 50,
+   "avg_moa": 1.2,
+   "best_moa": 1.2,
+   "shooter": "Gear Report",
+   "url": "https://gear-report.com/aero-precision-m4e1-11-5-5-56-complete-ar15-upper-review",
+   "confidence": "medium",
+   "note": "0.629in at 50 yd with red dot; barrels cooled 5 min between groups"
+  },
+  {
+   "rifle": "Aero Precision M4E1",
+   "barrel": "16in",
+   "ammo": "Black Hills 77gr match",
+   "shots_per_group": 5,
+   "groups": 1,
+   "distance_yd": 100,
+   "avg_moa": 0.95,
+   "best_moa": 0.95,
+   "shooter": "USA Gun Shop review",
+   "url": "https://www.usa-gun-shop.com/psa-vs-aero-precision",
+   "confidence": "low",
+   "note": "Content-farm review; 55gr PMC 1.3in same rifle. Supporting, not primary"
+  },
+  {
+   "rifle": "BCM (standard 16in C8 SFW heavy barrel)",
+   "barrel": "16in heavy chrome-lined",
+   "ammo": "Black Hills 77gr (TMK/OTM/SMK)",
+   "shots_per_group": 5,
+   "groups": null,
+   "distance_yd": 100,
+   "avg_moa": 1.36,
+   "best_moa": null,
+   "shooter": "TFB / Andrew",
+   "url": "https://www.thefirearmblog.com/blog/2015/06/09/black-hills-77-grain-tipped-matchking-precision-5-56mm-ammo",
+   "confidence": "high",
+   "note": "Stated average across the three Black Hills 77gr loads in that upper; 18in barrels in same test averaged 0.5-0.7in"
+  },
+  {
+   "rifle": "BCM Mk2 upper",
+   "barrel": "16in (Mk2 upper)",
+   "ammo": "Hornady and Black Hills loads",
+   "shots_per_group": 5,
+   "groups": null,
+   "distance_yd": 100,
+   "avg_moa": 0.8,
+   "best_moa": null,
+   "shooter": "American Rifleman",
+   "url": "https://www.americanrifleman.org/content/first-look-bravo-company-mfg-mk2-upper-receiver",
+   "confidence": "medium",
+   "note": "'group after group bracketed just a bit over 3/4 MOA, with a few fifth shots stretching to 1 inch'; Razor 1-6x, prone supported"
+  },
+  {
+   "rifle": "BCM (11.5 CHF upper, user report)",
+   "barrel": "11.5in",
+   "ammo": "Black Hills 77gr TMK",
+   "shots_per_group": 10,
+   "groups": null,
+   "distance_yd": 100,
+   "avg_moa": 2.0,
+   "best_moa": null,
+   "shooter": "Bone Frog customer review",
+   "url": "https://www.bonefrogammunition.com/products/5-56-77gr-bone-frog-ammunition-sierra-tipped-matchking-tmk",
+   "confidence": "low",
+   "note": "Reviewer: 'my 11.5in BCM will pull just under 2 MOA'; 3.5 MOA with red dot+magnifier"
+  },
+  {
+   "rifle": "Daniel Defense DDM4V7 Pro",
+   "barrel": "18in CHF chrome-lined S2W, 1:7",
+   "ammo": "69 and 77gr match",
+   "shots_per_group": 5,
+   "groups": null,
+   "distance_yd": 100,
+   "avg_moa": 0.95,
+   "best_moa": null,
+   "shooter": "NRA America's 1st Freedom",
+   "url": "https://www.americas1stfreedom.org/content/daniel-defense-ddm4v7-pro-reviewed",
+   "confidence": "medium",
+   "note": "'consistently below the MOA mark' with 69 and 77gr match; no numeric group table. 0.95 is a placeholder at the MOA line, not a measured average"
+  },
+  {
+   "rifle": "Daniel Defense DDM4V7 Pro",
+   "barrel": "18in CHF S2W",
+   "ammo": "Black Hills 77gr",
+   "shots_per_group": 5,
+   "groups": 1,
+   "distance_yd": 100,
+   "avg_moa": 0.27,
+   "best_moa": 0.27,
+   "shooter": "GunsAmerica Digest",
+   "url": "https://gunsamerica.com/digest/daniel-defense-3-gun-dominator-m4v7-pro-5-56-full-review",
+   "confidence": "low",
+   "note": "SINGLE best 5-shot group at 100 m, .27in; must not be treated as typical"
+  },
+  {
+   "rifle": "Daniel Defense DDM4V7 Pro",
+   "barrel": "18in CHF S2W",
+   "ammo": "Black Hills 77gr SMK",
+   "shots_per_group": 5,
+   "groups": null,
+   "distance_yd": 100,
+   "avg_moa": 0.4,
+   "best_moa": 0.27,
+   "shooter": "GlockTalk owner report",
+   "url": "https://www.glocktalk.com/threads/daniel-defense-m4v7-pro.1925987",
+   "confidence": "low",
+   "note": "'.25 to .5 inch five shot groups routinely, .27 and .31 best'; experienced owner, not instrumented"
+  },
+  {
+   "rifle": "Daniel Defense 14.5 SOCOM barrel (upper)",
+   "barrel": "14.5in SOCOM",
+   "ammo": "AAC 77gr SMK",
+   "shots_per_group": 5,
+   "groups": null,
+   "distance_yd": 100,
+   "avg_moa": 0.8,
+   "best_moa": 0.5,
+   "shooter": "ar15.com member (head-to-head vs Geissele URGI)",
+   "url": "https://ar15.com/forums/t_3_12/779959_Geissele-vs-DD-barrels-.html",
+   "confidence": "medium",
+   "note": "'mostly about .7-.9 MOA, final group close to .5'; shooter explicitly says the .5 group was best of the day"
+  },
+  {
+   "rifle": "Daniel Defense Mk18 upper",
+   "barrel": "10.3in",
+   "ammo": "HSM 77gr match",
+   "shots_per_group": 5,
+   "groups": null,
+   "distance_yd": 100,
+   "avg_moa": 1.47,
+   "best_moa": null,
+   "shooter": "The Tactical Den test",
+   "url": "https://thetacticalden.com/best-ar-15-complete-uppers",
+   "confidence": "low",
+   "note": "Unmagnified red dot; consistent cold-bore 5-shot groups 1.47 MOA"
+  },
+  {
+   "rifle": "Daniel Defense DDM4V7 (16in)",
+   "barrel": "16in",
+   "ammo": "AAC 77gr SMK",
+   "shots_per_group": 10,
+   "groups": 5,
+   "distance_yd": 100,
+   "avg_moa": 0.75,
+   "best_moa": null,
+   "shooter": "Reddit user (50 rounds)",
+   "url": "https://reddit.com/r/PalmettoStateArms/comments/1iltdg8/100_yard_groups",
+   "confidence": "low",
+   "note": "Reported .75 MOA with the same lot and LPVO used in his Sabre comparison"
+  },
+  {
+   "rifle": "Geissele Super Duty MOD1",
+   "barrel": "11.5in",
+   "ammo": "SIG Sauer 77gr Match",
+   "shots_per_group": 5,
+   "groups": null,
+   "distance_yd": 100,
+   "avg_moa": 1.53,
+   "best_moa": null,
+   "shooter": "TFB review",
+   "url": "https://thefirearmblog.com/blog/tfb-review-geissele-super-duty-mod1-44817217",
+   "confidence": "high",
+   "note": "Sled-mounted, multiple 5-shot groups; 1.68 with 62gr Fusion, 1.81 with 55gr AE"
+  },
+  {
+   "rifle": "Geissele 14.5 URGI (factory upper)",
+   "barrel": "14.5in",
+   "ammo": "AAC 77gr SMK",
+   "shots_per_group": 5,
+   "groups": null,
+   "distance_yd": 100,
+   "avg_moa": 1.25,
+   "best_moa": null,
+   "shooter": "ar15.com member",
+   "url": "https://ar15.com/forums/t_3_12/779959_Geissele-vs-DD-barrels-.html",
+   "confidence": "medium",
+   "note": "'between 1.1 and 1.4 MOA' over several 5-shot groups"
+  },
+  {
+   "rifle": "Geissele Super Duty 16in",
+   "barrel": "16in",
+   "ammo": "HSM 77gr match",
+   "shots_per_group": 5,
+   "groups": null,
+   "distance_yd": 100,
+   "avg_moa": 1.1,
+   "best_moa": null,
+   "shooter": "The Tactical Den test",
+   "url": "https://thetacticalden.com/best-ar-15-complete-uppers",
+   "confidence": "low",
+   "note": "Nightforce ATACR; 'consistent cold bore 5 shot groups around 1.10 MOA'"
+  },
+  {
+   "rifle": "Geissele Super Duty 12.5",
+   "barrel": "12.5in 1:7",
+   "ammo": "Super Vel 77gr OTM",
+   "shots_per_group": 5,
+   "groups": 10,
+   "distance_yd": 100,
+   "avg_moa": 1.4,
+   "best_moa": 0.8,
+   "shooter": "Optics Planet customer review",
+   "url": "https://opticsplanet.com/reviews/reviews-super-vel-ammunition-223-remington-77-grain-open-tip-match-brass-cased-pistol-am/5055f95c-0468-11f0-88a5-06e05e5d5d06.html",
+   "confidence": "low",
+   "note": "Suppressed, 6x; 'averaged ~1.4in, groups .8-1.75in, only one sub-MOA group'"
+  },
+  {
+   "rifle": "Geissele Super Duty 11.5 upper (reloads)",
+   "barrel": "11.5in",
+   "ammo": "77gr SMK handload",
+   "shots_per_group": 10,
+   "groups": 3,
+   "distance_yd": 100,
+   "avg_moa": 1.02,
+   "best_moa": 0.91,
+   "shooter": "ar15.com member",
+   "url": "https://ar15.com/forums/t_3_12/749214_Geissele-Super-Duty-upper---.html",
+   "confidence": "low",
+   "note": "Groups 1.05, 1.09, .91"
+  },
+  {
+   "rifle": "Sons of Liberty M4 L89",
+   "barrel": "16in 41V50 chromoly, 1:7",
+   "ammo": "Nosler 77gr ASP match",
+   "shots_per_group": 5,
+   "groups": 1,
+   "distance_yd": 100,
+   "avg_moa": 1.23,
+   "best_moa": 1.23,
+   "shooter": "Pew Pew Tactical",
+   "url": "https://www.pewpewtactical.com/sons-of-liberty-gun-works-m4-l89-review",
+   "confidence": "medium",
+   "note": "Single 5-shot group for that load, gun vise, 5-25x; 5-load average 1.81 includes 2.97 and 3.13 flyer groups"
+  },
+  {
+   "rifle": "Sons of Liberty MK1",
+   "barrel": "11.5/14.5in chrome-lined",
+   "ammo": "match ammo (unspecified)",
+   "shots_per_group": null,
+   "groups": null,
+   "distance_yd": 100,
+   "avg_moa": 1.0,
+   "best_moa": null,
+   "shooter": "Hunt Fish Shoot",
+   "url": "https://www.huntfishshootchannel.com/post/sons-of-liberty-gun-works-mk1",
+   "confidence": "low",
+   "note": "'still shoots under an inch at 100 yards with match ammo'; unquantified"
+  },
+  {
+   "rifle": "SOLGW carbine (review rifle)",
+   "barrel": "16in",
+   "ammo": "practice ammo",
+   "shots_per_group": 5,
+   "groups": null,
+   "distance_yd": 100,
+   "avg_moa": 1.5,
+   "best_moa": null,
+   "shooter": "Primary & Secondary (Matt Landfair)",
+   "url": "https://primaryandsecondary.com/solgw-the-final-thoughts-part-1",
+   "confidence": "low",
+   "note": "1.5 MOA with Micro T-1; author expects 1 MOA or under with Mk262 and a variable optic"
+  },
+  {
+   "rifle": "Sionics Patrol III upper",
+   "barrel": "16in lightweight",
+   "ammo": "PPU 75gr",
+   "shots_per_group": 10,
+   "groups": 6,
+   "distance_yd": 100,
+   "avg_moa": 1.281,
+   "best_moa": null,
+   "shooter": "Jerking the Trigger",
+   "url": "https://jerkingthetrigger.com/2016/12/19/review-sionics-weapon-systems-patrol-iii-upper",
+   "confidence": "high",
+   "note": "6 ten-shot groups across 3 round-count intervals; no group larger than 1.293in, average 1.281in; 75gr not 77gr"
+  },
+  {
+   "rifle": "Sionics 11.5 barrel (owner reports)",
+   "barrel": "11.5in reduced gas port",
+   "ammo": "Black Hills 77gr TMK / AAC 77gr",
+   "shots_per_group": null,
+   "groups": null,
+   "distance_yd": 200,
+   "avg_moa": 1.25,
+   "best_moa": null,
+   "shooter": "Sionics product-page customer reviews",
+   "url": "https://sionicsweaponsystems.com/lawenforcement/sionics-11-5-extreme-reduced-gas-port-barrel",
+   "confidence": "low",
+   "note": "One reviewer: 2.5in at 200 yd = 1.25 MOA with BH 77 TMK, Razor 1-6x, bipod+bag; another: 1.5 MOA or better with AAC 77"
+  }
+ ],
+ "accuracy_consensus": {
+  "method": "Per rifle family, cluster the multi-group, multi-shot (5 or 10) published averages. 3-shot single groups and single best groups are used only as 'best', never as the typical figure. 'expected_moa' is the range the page should show as expected performance; where evidence is thin the range is wider and the confidence/evidence fields say so. null = no usable published evidence.",
+  "families": [
+   {
+    "family": "PSA PA-15 nitride",
+    "barrels": "11.5 and 16",
+    "expected_moa": [
+     2.5,
+     3.5
+    ],
+    "confidence": "low",
+    "evidence": "No 77gr match-ammo group data found for either length. 55gr ball: 3.0 MOA typical (PewPew, 6x5-shot), 3 to 3.5 MOA (10-shot, PSA test). Range is inferred from ball-ammo data, not measured 77gr.",
+    "direct_77gr_data": false
+   },
+   {
+    "family": "PSA Sabre-15",
+    "barrels": "14.5 and 16 FN CHF",
+    "expected_moa": [
+     1.1,
+     1.5
+    ],
+    "confidence": "medium",
+    "evidence": "Six 5-shot groups AAC 77 OTM: one .92, one ~1.0, four 1.2-1.3 (Ammoland). 77gr handload 1.6in at 14.5 (TFB). User 10-shot AAC 77 1.5-1.75. Typical 1.2-1.3, best under 1."
+   },
+   {
+    "family": "IWI Zion-15",
+    "barrels": "12.5, 16, 18 SPR",
+    "expected_moa": [
+     1.0,
+     1.6
+    ],
+    "confidence": "medium",
+    "evidence": "16in: ~2 MOA average including shooter flyers, best just under 1 (PewPew, 4 loads x 5-shot). 16in 3-shot BH MK262 1.0 (TheGunMag). 18in SPR: avg .66, best .562, 5-shot (Small Arms Review). 12.5 best-of-test 1.0 with 75gr TAP. Use 1.0-1.6 for the 16in, ~0.7-1.0 for the SPR."
+   },
+   {
+    "family": "Aero Precision",
+    "barrels": "11.5 and 16",
+    "expected_moa": [
+     1.0,
+     1.5
+    ],
+    "confidence": "low",
+    "evidence": "11.5 M4E1 upper: 5-shot Sig 77 OTM .629in at 50 yd = 1.2 MOA, single group with a red dot (Gear Report). 16in M4E1: 77gr Black Hills .95in, single group (content-farm review). Only two single 5-shot groups."
+   },
+   {
+    "family": "BCM",
+    "barrels": "11.5, 16 (standard and CHF)",
+    "expected_moa": [
+     0.9,
+     1.5
+    ],
+    "confidence": "medium",
+    "evidence": "16in C8 SFW heavy chrome-lined: average 1.36in across three Black Hills 77gr loads, multiple 5-shot groups (TFB). 16in Mk2: multiple 5-shot groups just over 3/4 MOA (American Rifleman). 11.5 user: 'just under 2 MOA' (weak)."
+   },
+   {
+    "family": "Daniel Defense",
+    "barrels": "10.3, 14.5, 16, 18 (V7 Pro)",
+    "expected_moa": [
+     0.7,
+     1.2
+    ],
+    "confidence": "medium",
+    "evidence": "18in V7 Pro: 'consistently below MOA' with 69/77gr match (NRA); single best group .27 (GunsAmerica), owner reports .25-.5 typical. 14.5 SOCOM: .7-.9 over several 5-shot groups with AAC 77 SMK. 10.3 Mk18: 1.47 (unmagnified). 16in: .75 reported (reddit)."
+   },
+   {
+    "family": "Geissele Super Duty",
+    "barrels": "11.5, 12.5, 14.5, 16",
+    "expected_moa": [
+     1.1,
+     1.6
+    ],
+    "confidence": "medium",
+    "evidence": "11.5 MOD1: avg 1.53in, multiple sled-mounted 5-shot groups with SIG 77 (TFB). 14.5 URGI: 1.1-1.4 (ar15.com). 16in: 1.10 (The Tactical Den). 12.5: 1.4 avg over ~10 groups, best .8 (customer)."
+   },
+   {
+    "family": "Sons of Liberty Gun Works",
+    "barrels": "11.5, 14.5, 16",
+    "expected_moa": [
+     1.0,
+     1.5
+    ],
+    "confidence": "low",
+    "evidence": "16in M4 L89: 1.23in single 5-shot group with Nosler 77 ASP, gun vise (PewPew). P&S review 1.5 MOA with a T-1 and practice ammo. SOLGW claims sub-MOA with match ammo (manufacturer). One group and one claim is thin."
+   },
+   {
+    "family": "Sionics",
+    "barrels": "11.5, 16",
+    "expected_moa": [
+     1.1,
+     1.5
+    ],
+    "confidence": "medium",
+    "evidence": "16in Patrol III: six 10-shot groups, average 1.281in, worst 1.293 (Jerking the Trigger, 75gr PPU). 11.5 owner reports 2.5in at 200 yd (1.25 MOA) with BH 77 TMK and 1.5 MOA with AAC 77."
+   }
+  ]
+ },
+ "bc": {
+  "77gr_smk": {
+   "bullet": "Sierra 22 cal 77 gr HPBT MatchKing (SKU 9377 / 9377T / 9377G), used in Mk262, IMI Razor Core, AAC 77 OTM, Federal GMM 77, Black Hills 77 OTM",
+   "g7": 0.182,
+   "g1": 0.372,
+   "sources": [
+    {
+     "who": "Sierra Bullets (Sierra BC chart mirror, item 9377)",
+     "url": "https://shootax.com/sierra-bc",
+     "note": "G1 0.372, G7 0.182"
+    },
+    {
+     "who": "BallisticsBoard bullet database",
+     "url": "https://ballisticsboard.com/bullets/e17b09f9-9599-4c0a-a185-0994ca91d97a",
+     "note": "G7 0.182, G1 0.372, sourced to Sierra"
+    },
+    {
+     "who": "Ultimate Reloader (Sierra 77gr SMK test)",
+     "url": "https://ultimatereloader.com/2025/05/25/tested-sierra-22-caliber-77-grain-matchking",
+     "note": "'G1 BC of 0.372 and G7 BC of 0.182'"
+    },
+    {
+     "who": "Black Bayou Armory (Sierra 9377 listing)",
+     "url": "https://blackbayouarmory.com/product/sierra-9377-matchking-bullets",
+     "note": "G1 .372 / G7 .182"
+    }
+   ],
+   "load_specific_variants": [
+    {
+     "load": "Federal Gold Medal 77gr SMK (GM223M3)",
+     "g7": 0.188,
+     "g1": 0.372,
+     "url": "https://www.federalpremium.com/rifle/gold-medal/gold-medal-sierra-matchking/11-GM223M3.html",
+     "note": "Federal's own published G7 for the loaded cartridge, above Sierra's bullet-only figure"
+    },
+    {
+     "load": "Sierra MatchKing 77gr .223 factory load listing",
+     "g7": 0.197,
+     "url": "https://getballisticapp.com/ammo/sierra",
+     "note": "Third-party app; conflicts with Sierra's .182, low weight"
+    }
+   ]
+  },
+  "77gr_tmk": {
+   "bullet": "Sierra 22 cal 77 gr Tipped MatchKing (SKU 7177), used in Black Hills 77gr TMK",
+   "g7": 0.207,
+   "g1": 0.42,
+   "sources": [
+    {
+     "who": "Sierra Bullets (Sierra BC chart mirror, item 7177)",
+     "url": "https://shootax.com/sierra-bc",
+     "note": "G1 0.420, G7 0.207"
+    },
+    {
+     "who": "Bone Frog Ammunition (Sierra TMK product spec)",
+     "url": "https://www.bonefrogammunition.com/products/5-56-77gr-bone-frog-ammunition-sierra-tipped-matchking-tmk",
+     "note": "0.420 G1 | .207 G7"
+    },
+    {
+     "who": "Zima Ballistics Sierra table",
+     "url": "https://zimaballistics.com/bullets/sierra",
+     "note": "G1 0.420, G7 0.207"
+    }
+   ]
+  },
+  "verdict_on_lead_bc": "Lead used G7 0.190. Sierra publishes 0.182 for the 77 SMK (the Mk262 bullet) and 0.207 for the TMK. 0.190 is 4% high for the SMK - defensible as a middle value if the page mixes OTM and TMK, but for a Mk262-type 77gr OTM sheet use 0.182 and note Federal's 0.188 loaded figure. 0.190 slightly overstates retained velocity."
+ },
+ "thresholds": [
+  {
+   "fps": 1900,
+   "applies_to": "Black Hills 77gr TMK",
+   "who": "Black Hills (quoted by The Firearm Blog)",
+   "url": "https://thefirearmblog.com/blog/2015/06/09/black-hills-77-grain-tipped-matchking-precision-5-56mm-ammo",
+   "type": "manufacturer",
+   "note": "'According to Black Hills, the 77 gr TMK round will reliably fragments at 1900 fps velocity.' Contrasted with 2700 fps for M855/M193"
+  },
+  {
+   "fps": 1900,
+   "applies_to": "Black Hills 77gr TMK",
+   "who": "ar15.com defensive-round list (Black Hills stated threshold)",
+   "url": "https://ar15.com/forums/t_3_16/721162_Updated-data-for-223-5-56-defensive-rounds-specs-from-a-10-5-inch-barrel-.html",
+   "type": "compilation",
+   "note": "'1900 fps or less - 250 yds'; list notes Black Hills only tested down to 1900"
+  },
+  {
+   "fps": 2200,
+   "applies_to": "Black Hills 77gr MK262 Mod 1 (77 SMK OTM)",
+   "who": "ar15.com defensive-round list, 'the Manufactures stated threshold'",
+   "url": "https://ar15.com/forums/t_3_16/721162_Updated-data-for-223-5-56-defensive-rounds-specs-from-a-10-5-inch-barrel-.html",
+   "type": "compilation",
+   "note": "List: 2420 fps from 10.5in, 2200 fps threshold, ~75 yd. Author observed fragmentation at 2148 fps from a 10.3 HK416"
+  },
+  {
+   "fps": 2250,
+   "applies_to": "75-77gr OTM / Mk262",
+   "who": "ar15.com member (effective-range thread), widely repeated",
+   "url": "https://ar15.com/forums/t_3_16/363223_Effective_Range_of_75gr_or_77gr_5_56_from_a_10_5andamp__34__Barrel.html",
+   "type": "forum",
+   "note": "'A much more realistic threshold for reliable fragmentation with the 75-77 grain OTM loads is 2,250 FPS'"
+  },
+  {
+   "fps": 2100,
+   "applies_to": "77gr open-tip match (Mk262 type)",
+   "who": "Ammo Oracle / AR15.com",
+   "url": "https://ar15.com/ammo-oracle/terminal-performance/heavier.html?m=terminal",
+   "type": "reference",
+   "note": "'maintain their fragmentation down to below 2100 fps ... out to as far as 300 yards'"
+  },
+  {
+   "fps": 2100,
+   "applies_to": "77gr OTM (Mk262 type)",
+   "who": "Buffalo Creek Ammunition",
+   "url": "https://bcammo.com/best-ammo-for-10-5-barrels",
+   "type": "retailer",
+   "note": "'much lower fragmentation threshold (~2,100 FPS)'"
+  },
+  {
+   "fps": 2100,
+   "applies_to": "77gr OTM",
+   "who": "gunpartpicker gel-test tool, citing Roberts NDIA 2008 for 77gr OTM",
+   "url": "https://gunpartpicker.net/tools/ballistic-gel-test",
+   "type": "tertiary",
+   "note": "Attributes ~2,100 fps to Roberts (NDIA 2008); 'some tests 1,900'"
+  },
+  {
+   "fps": 2000,
+   "applies_to": "Black Hills MK262 Mod 1-C 77gr OTM",
+   "who": "Tatted Tacticals guide",
+   "url": "https://tattedtacticals.com/black-hills-556-ammo-guide",
+   "type": "retailer/guide",
+   "note": "'fragmentation at impact velocities above approximately 2,000 fps'; TMK listed ~1900"
+  },
+  {
+   "fps": 2700,
+   "applies_to": "55gr M193 and 62gr M855 (baseline, not 77gr)",
+   "who": "Fackler / Black Hills, as cited by TFB",
+   "url": "https://thefirearmblog.com/blog/2015/06/09/black-hills-77-grain-tipped-matchking-precision-5-56mm-ammo",
+   "type": "reference",
+   "note": "Comparison baseline the 77gr thresholds are stated against"
+  }
+ ],
+ "notes": {
+  "what_holds_up": "Of the lead's four assumptions only the 11.5in velocity holds. 2,450 from 11.5 matches the median of four published averages (2,455). 2,600 from 16in is about 90-100 fps low; 16in 77gr OTM/TMK averages cluster 2,682-2,730 (median 2,690), the lower published figures being an old Black Hills lot (2,592) and a 30-shot multi-lot AAC test (2,525). 2,670 from 18in is about 50 fps low (median 2,720). G7 0.190 is 4% above Sierra's published 0.182 for the 77 SMK.",
+  "velocity_spread_caveats": "Lot-to-lot variation is large. AAC 77gr OTM has been measured 2,350 to 2,728 fps depending on lot (YouTube lot test, 30 shots, SD 72, ES 212). Black Hills older LC14 lots ran ~2,592 in 16in where newer lots run 2,698-2,730. The consensus is a typical value, not a guarantee; low/high are the realistic band.",
+  "suppressor_effect": "Suppressors add roughly 10-40 fps at the muzzle on this platform. Most data here is unsuppressed; the 12.5in 2,649 figure (Criterion, suppressed) is the clearest fast-barrel-plus-can example and should not be treated as typical for 12.5in.",
+  "accuracy_caveats": "Accuracy is shooter-, optic- and skill-dependent, and 3-shot groups are systematically smaller than 5- or 10-shot groups. The two widely circulated 'sub-MOA' claims for the DDM4V7 Pro rest on single best 5-shot groups (.27in) and must not be presented as typical accuracy. PA-15 has no published 77gr match-ammo group data at either length; its 2.5-3.5 MOA range is inferred from 55gr ball. Aero and SOLGW rest on one 5-shot group each.",
+  "could_not_verify": [
+   "ar15.com 41-load suppressed velocity test (10.5/11.5/12.5/14.5 with Black Hills 77 OTM, 77 TMK, IMI 77) - Cloudflare blocked both curl and a text proxy; tables are images in the original thread. Not cited as a number anywhere above.",
+   "Any 13.7in or 13.9in 77gr chronograph result from a named test or manufacturer; only one Reddit report (~2,525 fps, Black Hills 77 SMK, ARC 13.9).",
+   "PSA PA-15 11.5in velocity or accuracy with 77gr ammo - no published data found.",
+   "A published G7 BC for the 77gr SMK above 0.182 from a laboratory source (Applied Ballistics/Litz custom drag); only Sierra 0.182, Federal 0.188 for its load, and third-party 0.197 were found.",
+   "Sierra's own product page for 77gr TMK G7 0.207 - confirmed through two mirrors and Bone Frog's spec sheet, not the Sierra page directly.",
+   "Geissele and BCM numbers come from reviews with different optics and rests, so their expected-MOA ranges are wider than the measured averages suggest."
+  ],
+  "accuracy_next_step": "For the page, quote expected ranges from accuracy_consensus and keep 'best group' figures as separate annotated examples (DDM4V7 Pro .27in, IWI SPR .562in) so they cannot be mistaken for typical accuracy."
+ }
+}

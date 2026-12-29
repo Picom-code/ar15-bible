@@ -1,0 +1,1634 @@
+{
+ "first": "charles",
+ "g7_bc": 0.188,
+ "effective": {
+  "circle_in": 8,
+  "floor_fps": 2100,
+  "cap_yd": 600
+ },
+ "foot": "Accuracy and speed are what each gun should do with 77gr OTM, based on published tests where they exist, not measured on these guns. Effective distance is how far that bullet stays above 2,100 fps. Published minimums run from about 2,000 to 2,250 fps, and at 2,250 these distances drop by about 70 yards. Weights and lengths are estimates. The sight view shows the middle of what you would see, at true scale. Pictures are AI renders made from real product photos. Prices checked Dec 29, 2026.",
+ "budget": [
+  {
+   "label": "$1,000",
+   "build": "charles",
+   "note": "PSA 11.5″"
+  },
+  {
+   "label": "$1,500",
+   "build": "b1500",
+   "note": "Ruger Harrier 16″"
+  },
+  {
+   "label": "$2,000",
+   "build": "b2000",
+   "note": "IWI Zion-15 16″"
+  },
+  {
+   "label": "$2,500",
+   "build": "b2500",
+   "note": "IWI Zion SPR 18″"
+  },
+  {
+   "label": "$3,000",
+   "build": "b3000",
+   "note": "Daniel Defense 18″"
+  }
+ ],
+ "proven": [
+  {
+   "label": "Charles",
+   "build": "charles",
+   "note": "PSA 11.5″"
+  },
+  {
+   "label": "Pierce",
+   "build": "pierce",
+   "note": "Colt 16″"
+  },
+  {
+   "label": "Sean",
+   "build": "sean",
+   "note": "PSA 11.5″"
+  },
+  {
+   "label": "Pico",
+   "build": "pico",
+   "note": "Daniel Defense 18″"
+  }
+ ],
+ "builds": [
+  {
+   "id": "charles",
+   "name": "Charles",
+   "short": "Charles",
+   "tagline": "Suppressed 11.5″ for under $1,000.",
+   "alt": "PSA 11.5 inch AR-15 with a SIG ROMEO5 and a Bushmaster MUTA II suppressor",
+   "barrel_in": "11.5",
+   "muzzle_fps": 2455,
+   "moa": 2.5,
+   "moa_note": "An estimate. The 16″ version of this gun shoots about 3 MOA with cheap ammo.",
+   "moa_src": [
+    [
+     "Pew Pew Tactical",
+     "https://www.pewpewtactical.com/psa-pa-15-vs-sabre-15"
+    ]
+   ],
+   "weight_lb": 7.1,
+   "length_in": 30.9,
+   "optic": {
+    "mags": [
+     1
+    ],
+    "plane": "dot",
+    "dot": 2,
+    "dotName": "2 MOA dot",
+    "reticle": [
+     {
+      "t": "dot",
+      "d": 2
+     }
+    ],
+    "height_in": 2.6,
+    "name": "SIG ROMEO5 Gen II"
+   },
+   "parts": [
+    {
+     "slot": "host",
+     "name": "PSA PA-15 11.5″",
+     "price": 479.99,
+     "shop": "Palmetto State Armory",
+     "url": "https://palmettostatearmory.com/psa-11-5-carbine-5-56-1-7-nitride-10-5-lightweight-hex-mlok-classic-har-15-pistol-black.html",
+     "what": "Short, light and complete out of the box. Nitride barrel, free-float rail.",
+     "pin": [
+      0.37,
+      0.42
+     ]
+    },
+    {
+     "slot": "can",
+     "name": "Bushmaster MUTA II",
+     "price": 399.98,
+     "shop": "Botach",
+     "url": "https://botach.com/bushmaster-muta-ii-bm-5-56-direct-thread-suppressor/",
+     "what": "3D-printed Inconel. Threads straight onto the barrel, no mount to buy.",
+     "pin": [
+      0.918,
+      0.33
+     ]
+    },
+    {
+     "slot": "optic",
+     "name": "SIG ROMEO5 Gen II",
+     "price": 109.0,
+     "shop": "Bereli",
+     "url": "https://www.bereli.com/sig-romeo5-gen-ii/",
+     "what": "Red dot. Put the dot on the target and shoot, both eyes open.",
+     "pin": [
+      0.432,
+      0.09
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1500",
+   "name": "$1,500",
+   "short": "$1,500",
+   "tagline": "A longer rifle with a scope and a light.",
+   "alt": "Ruger Harrier with a SIG 1-6x scope, Streamlight light and OCL Polonium suppressor",
+   "barrel_in": "16",
+   "muzzle_fps": 2690,
+   "moa": 1.5,
+   "moa_note": "Published averages with 75 and 77gr run from 0.9 to 1.7 inches.",
+   "moa_src": [
+    [
+     "GunsAmerica",
+     "https://gunsamerica.com/digest/ruger-harrier-review-budget-ar-15"
+    ],
+    [
+     "Shooting Times",
+     "https://www.shootingtimes.com/editorial/ruger-harrier-ar-15/561165"
+    ]
+   ],
+   "weight_lb": 9.8,
+   "length_in": 36.8,
+   "optic": {
+    "name": "SIG TANGO-MSR",
+    "mags": [
+     1,
+     3,
+     6
+    ],
+    "plane": "sfp",
+    "trueAt": 6,
+    "dot": 1,
+    "dotName": "center dot",
+    "reticle": [
+     {
+      "t": "dot",
+      "d": 1
+     },
+     {
+      "t": "ring",
+      "d": 10.83,
+      "w": 0.3,
+      "from": 130,
+      "to": 410
+     },
+     {
+      "t": "line",
+      "a": [
+       0,
+       2.75
+      ],
+      "b": [
+       0,
+       13.2
+      ],
+      "w": 0.1
+     },
+     {
+      "t": "line",
+      "a": [
+       -1.5,
+       3.7
+      ],
+      "b": [
+       1.5,
+       3.7
+      ],
+      "w": 0.12
+     },
+     {
+      "t": "line",
+      "a": [
+       -1.3,
+       5.25
+      ],
+      "b": [
+       1.3,
+       5.25
+      ],
+      "w": 0.12
+     },
+     {
+      "t": "line",
+      "a": [
+       -1.1,
+       7.0
+      ],
+      "b": [
+       1.1,
+       7.0
+      ],
+      "w": 0.12
+     },
+     {
+      "t": "line",
+      "a": [
+       -0.9,
+       8.93
+      ],
+      "b": [
+       0.9,
+       8.93
+      ],
+      "w": 0.12
+     },
+     {
+      "t": "line",
+      "a": [
+       -0.8,
+       11.02
+      ],
+      "b": [
+       0.8,
+       11.02
+      ],
+      "w": 0.12
+     },
+     {
+      "t": "line",
+      "a": [
+       -0.7,
+       13.2
+      ],
+      "b": [
+       0.7,
+       13.2
+      ],
+      "w": 0.12
+     },
+     {
+      "t": "line",
+      "a": [
+       -5.84,
+       0
+      ],
+      "b": [
+       -9.6,
+       0
+      ],
+      "w": 0.35
+     },
+     {
+      "t": "line",
+      "a": [
+       5.84,
+       0
+      ],
+      "b": [
+       9.6,
+       0
+      ],
+      "w": 0.35
+     }
+    ],
+    "height_in": 2.7
+   },
+   "parts": [
+    {
+     "slot": "host",
+     "name": "Ruger Harrier 16″",
+     "price": 589.9,
+     "shop": "Fort Thompson",
+     "url": "https://fortthompson.com/ruger-harrier-magpul-5-56-nato-16-1-semi-automatic-rifle",
+     "what": "Longer barrel, softer mid-length gas, Magpul stock and grip.",
+     "pin": [
+      0.384,
+      0.513
+     ]
+    },
+    {
+     "slot": "can",
+     "name": "OCL Polonium",
+     "price": 532.0,
+     "shop": "Dry Creek Arsenal",
+     "url": "https://drycreekarsenal.com/products/polonium_5_56_blk",
+     "what": "Independently tested, and known for being quiet for its price.",
+     "pin": [
+      0.928,
+      0.383
+     ]
+    },
+    {
+     "slot": "optic",
+     "name": "SIG TANGO-MSR 1-6x24",
+     "price": 208.88,
+     "shop": "BattleHawk Armory",
+     "url": "https://battlehawkarmory.com/product/sig-sauer-tango-msr-1-6x24mm-sfp-riflescope-illuminated-msr-bdc-6-reticle-alpha-msr-mount-black",
+     "what": "1x up close, 6x for distance. Mount and throw lever in the box.",
+     "pin": [
+      0.439,
+      0.161
+     ]
+    },
+    {
+     "slot": "light",
+     "name": "Streamlight ProTac HL-X",
+     "price": 128.79,
+     "shop": "Apex Ordnance",
+     "url": "https://apexordnance.com/product/streamlight-pro-tac-railmount-hl-x-weapon-mounted-light",
+     "what": "1,000 lumens with a pressure switch and M-LOK mount in the box.",
+     "pin": [
+      0.757,
+      0.334
+     ]
+    },
+    {
+     "slot": "buffer",
+     "name": "H3 buffer",
+     "price": 16.49,
+     "shop": "KM Tactical",
+     "url": "https://kmtactical.net/product/ar-15-h3-carbine-buffer",
+     "what": "Heavier buffer. Softer recoil, less gas in your face.",
+     "pin": [
+      0.121,
+      0.378
+     ]
+    }
+   ],
+   "prev": "charles"
+  },
+  {
+   "id": "b2000",
+   "name": "$2,000",
+   "short": "$2,000",
+   "tagline": "A better rifle, a match trigger and twice the light.",
+   "alt": "IWI Zion-15 with a SIG 1-6x scope, Streamlight light and OCL Polonium suppressor",
+   "barrel_in": "16",
+   "muzzle_fps": 2690,
+   "moa": 1.3,
+   "moa_note": "One review got about 2 MOA with mixed ammo and just under 1 with 77gr.",
+   "moa_src": [
+    [
+     "Pew Pew Tactical",
+     "https://www.pewpewtactical.com/iwi-zion-15-review"
+    ]
+   ],
+   "weight_lb": 10.0,
+   "length_in": 36.8,
+   "optic": {
+    "name": "SIG TANGO-MSR",
+    "mags": [
+     1,
+     3,
+     6
+    ],
+    "plane": "sfp",
+    "trueAt": 6,
+    "dot": 1,
+    "dotName": "center dot",
+    "reticle": [
+     {
+      "t": "dot",
+      "d": 1
+     },
+     {
+      "t": "ring",
+      "d": 10.83,
+      "w": 0.3,
+      "from": 130,
+      "to": 410
+     },
+     {
+      "t": "line",
+      "a": [
+       0,
+       2.75
+      ],
+      "b": [
+       0,
+       13.2
+      ],
+      "w": 0.1
+     },
+     {
+      "t": "line",
+      "a": [
+       -1.5,
+       3.7
+      ],
+      "b": [
+       1.5,
+       3.7
+      ],
+      "w": 0.12
+     },
+     {
+      "t": "line",
+      "a": [
+       -1.3,
+       5.25
+      ],
+      "b": [
+       1.3,
+       5.25
+      ],
+      "w": 0.12
+     },
+     {
+      "t": "line",
+      "a": [
+       -1.1,
+       7.0
+      ],
+      "b": [
+       1.1,
+       7.0
+      ],
+      "w": 0.12
+     },
+     {
+      "t": "line",
+      "a": [
+       -0.9,
+       8.93
+      ],
+      "b": [
+       0.9,
+       8.93
+      ],
+      "w": 0.12
+     },
+     {
+      "t": "line",
+      "a": [
+       -0.8,
+       11.02
+      ],
+      "b": [
+       0.8,
+       11.02
+      ],
+      "w": 0.12
+     },
+     {
+      "t": "line",
+      "a": [
+       -0.7,
+       13.2
+      ],
+      "b": [
+       0.7,
+       13.2
+      ],
+      "w": 0.12
+     },
+     {
+      "t": "line",
+      "a": [
+       -5.84,
+       0
+      ],
+      "b": [
+       -9.6,
+       0
+      ],
+      "w": 0.35
+     },
+     {
+      "t": "line",
+      "a": [
+       5.84,
+       0
+      ],
+      "b": [
+       9.6,
+       0
+      ],
+      "w": 0.35
+     }
+    ],
+    "height_in": 2.7
+   },
+   "parts": [
+    {
+     "slot": "host",
+     "name": "IWI Zion-15 16″",
+     "price": 929.99,
+     "shop": "KyGunCo",
+     "url": "https://kygunco.com/product/iwi-israel-weapon-industries-z15tac16-zion-z-15-5.56-nato-tactical-16-30rd-bravo-b5",
+     "what": "Heavier barrel, 15″ free-float rail, B5 stock and grip.",
+     "pin": [
+      0.386,
+      0.522
+     ]
+    },
+    {
+     "slot": "can",
+     "name": "OCL Polonium",
+     "price": 532.0,
+     "shop": "Dry Creek Arsenal",
+     "url": "https://drycreekarsenal.com/products/polonium_5_56_blk",
+     "what": "Independently tested, and known for being quiet for its price.",
+     "pin": [
+      0.924,
+      0.388
+     ]
+    },
+    {
+     "slot": "trigger",
+     "name": "LaRue MBT-2S trigger",
+     "price": 114.99,
+     "shop": "BattleHawk Armory",
+     "url": "https://battlehawkarmory.com/product/larue-tactical-ltmbt2s-mbt-2s-black-two-stage-curved-fits-ar10-ar15",
+     "what": "Two-stage, 4.5 pounds. A light first pull, then a clean break.",
+     "pin": [
+      0.309,
+      0.575
+     ]
+    },
+    {
+     "slot": "optic",
+     "name": "SIG TANGO-MSR 1-6x24",
+     "price": 208.88,
+     "shop": "BattleHawk Armory",
+     "url": "https://battlehawkarmory.com/product/sig-sauer-tango-msr-1-6x24mm-sfp-riflescope-illuminated-msr-bdc-6-reticle-alpha-msr-mount-black",
+     "what": "1x up close, 6x for distance. Mount and throw lever in the box.",
+     "pin": [
+      0.442,
+      0.158
+     ]
+    },
+    {
+     "slot": "light",
+     "name": "Streamlight ProTac 2.0 HP",
+     "price": 148.98,
+     "shop": "Kenzie’s Optics",
+     "url": "https://kenziesoptics.com/product/streamlight-protac-2-0-hp-mount-rail",
+     "what": "2,000 lumens. Rechargeable, M-LOK mount in the box.",
+     "pin": [
+      0.761,
+      0.345
+     ]
+    },
+    {
+     "slot": "buffer",
+     "name": "H3 buffer",
+     "price": 16.49,
+     "shop": "KM Tactical",
+     "url": "https://kmtactical.net/product/ar-15-h3-carbine-buffer",
+     "what": "Heavier buffer. Softer recoil, less gas in your face.",
+     "pin": [
+      0.132,
+      0.405
+     ]
+    }
+   ],
+   "prev": "b1500",
+   "pics": "b2000z"
+  },
+  {
+   "id": "b2500",
+   "name": "$2,500",
+   "short": "$2,500",
+   "tagline": "A longer, more accurate barrel and 8x zoom.",
+   "alt": "IWI Zion-15 SPR with a Vortex 1-8x scope, Streamlight light and OCL Polonium suppressor",
+   "barrel_in": "18",
+   "muzzle_fps": 2720,
+   "moa": 1.0,
+   "moa_note": "Two published tests with 77gr averaged 0.7 and 1.2 inches.",
+   "moa_src": [
+    [
+     "Small Arms Review",
+     "https://smallarmsreview.com/iwi-zion-15-special-purpose-rifle-spr-great-ideas-never-fade-away"
+    ],
+    [
+     "Athlon Outdoors",
+     "https://athlonoutdoors.com/article/iwi-zion-15-spr-18-ar-15"
+    ]
+   ],
+   "weight_lb": 10.9,
+   "length_in": 39.0,
+   "optic": {
+    "name": "Vortex Strike Eagle",
+    "mags": [
+     1,
+     4,
+     8
+    ],
+    "plane": "ffp",
+    "dot": 0.45,
+    "dotName": "center dot",
+    "reticle": [
+     {
+      "t": "dot",
+      "d": 0.45
+     },
+     {
+      "t": "line",
+      "a": [
+       0,
+       1.2
+      ],
+      "b": [
+       0,
+       14.6
+      ],
+      "w": 0.12
+     },
+     {
+      "t": "line",
+      "a": [
+       -1.2,
+       2.4
+      ],
+      "b": [
+       1.2,
+       2.4
+      ],
+      "w": 0.14
+     },
+     {
+      "t": "line",
+      "a": [
+       -1.8,
+       5.6
+      ],
+      "b": [
+       1.8,
+       5.6
+      ],
+      "w": 0.14
+     },
+     {
+      "t": "line",
+      "a": [
+       -2.4,
+       9.5
+      ],
+      "b": [
+       2.4,
+       9.5
+      ],
+      "w": 0.14
+     },
+     {
+      "t": "line",
+      "a": [
+       -3,
+       14.6
+      ],
+      "b": [
+       3,
+       14.6
+      ],
+      "w": 0.14
+     },
+     {
+      "t": "line",
+      "a": [
+       -2,
+       0
+      ],
+      "b": [
+       -22,
+       0
+      ],
+      "w": 0.16
+     },
+     {
+      "t": "line",
+      "a": [
+       2,
+       0
+      ],
+      "b": [
+       22,
+       0
+      ],
+      "w": 0.16
+     },
+     {
+      "t": "line",
+      "a": [
+       -22,
+       0
+      ],
+      "b": [
+       -60,
+       0
+      ],
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "a": [
+       22,
+       0
+      ],
+      "b": [
+       60,
+       0
+      ],
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "a": [
+       0,
+       22
+      ],
+      "b": [
+       0,
+       60
+      ],
+      "w": 1.2
+     }
+    ],
+    "height_in": 2.7
+   },
+   "parts": [
+    {
+     "slot": "host",
+     "name": "IWI Zion-15 SPR 18″",
+     "price": 1288.99,
+     "shop": "KyGunCo",
+     "url": "https://www.kygunco.com/product/israel-weapon-industries-z15spr18-zion-z-15-5.56-nato-special-purpose-18-30rd-black",
+     "what": "18″ heavy barrel, two-stage match trigger, and gas you can turn down for the suppressor.",
+     "pin": [
+      0.371,
+      0.528
+     ]
+    },
+    {
+     "slot": "can",
+     "name": "OCL Polonium",
+     "price": 532.0,
+     "shop": "Dry Creek Arsenal",
+     "url": "https://drycreekarsenal.com/products/polonium_5_56_blk",
+     "what": "Independently tested, and known for being quiet for its price.",
+     "pin": [
+      0.923,
+      0.372
+     ]
+    },
+    {
+     "slot": "optic",
+     "name": "Vortex Strike Eagle 1-8x24",
+     "price": 389.95,
+     "shop": "AR15Discounts",
+     "url": "https://ar15discounts.com/products/vortex-strike-eagle-1-8x24mm-30mm-ebr-8-ffp-rifle-scope-se-1801-black/",
+     "what": "More zoom, and aiming marks that stay true at every setting.",
+     "pin": [
+      0.418,
+      0.131
+     ]
+    },
+    {
+     "slot": "mount",
+     "name": "Vortex Sport 30mm mount",
+     "price": 119.99,
+     "shop": "BattleHawk Armory",
+     "url": "https://battlehawkarmory.com/product/vortex-sport-cantilever-scope-mount-30mm-rings-2-in-offset-matte-black",
+     "what": "Holds the scope at the right height and eye distance.",
+     "pin": [
+      0.34,
+      0.267
+     ]
+    },
+    {
+     "slot": "light",
+     "name": "Streamlight ProTac 2.0 HP",
+     "price": 148.98,
+     "shop": "Kenzie’s Optics",
+     "url": "https://kenziesoptics.com/product/streamlight-protac-2-0-hp-mount-rail",
+     "what": "2,000 lumens. Rechargeable, M-LOK mount in the box.",
+     "pin": [
+      0.768,
+      0.333
+     ]
+    }
+   ],
+   "prev": "b2000",
+   "pics": "b2500z"
+  },
+  {
+   "id": "b3000",
+   "name": "$3,000",
+   "short": "$3,000",
+   "tagline": "Pico’s rifle on sale, with a tougher suppressor and tuned gas.",
+   "alt": "Daniel Defense DDM4V7 Pro with a Vortex 1-8x scope, Streamlight light and Rugged Razor 556 suppressor",
+   "barrel_in": "18",
+   "muzzle_fps": 2720,
+   "moa": 0.9,
+   "moa_note": "The NRA’s test stayed under 1 MOA with 69 and 77gr match ammo.",
+   "moa_src": [
+    [
+     "NRA",
+     "https://www.americas1stfreedom.org/content/daniel-defense-ddm4v7-pro-reviewed"
+    ]
+   ],
+   "weight_lb": 10.8,
+   "length_in": 38.0,
+   "optic": {
+    "name": "Vortex Strike Eagle",
+    "mags": [
+     1,
+     4,
+     8
+    ],
+    "plane": "ffp",
+    "dot": 0.45,
+    "dotName": "center dot",
+    "reticle": [
+     {
+      "t": "dot",
+      "d": 0.45
+     },
+     {
+      "t": "line",
+      "a": [
+       0,
+       1.2
+      ],
+      "b": [
+       0,
+       14.6
+      ],
+      "w": 0.12
+     },
+     {
+      "t": "line",
+      "a": [
+       -1.2,
+       2.4
+      ],
+      "b": [
+       1.2,
+       2.4
+      ],
+      "w": 0.14
+     },
+     {
+      "t": "line",
+      "a": [
+       -1.8,
+       5.6
+      ],
+      "b": [
+       1.8,
+       5.6
+      ],
+      "w": 0.14
+     },
+     {
+      "t": "line",
+      "a": [
+       -2.4,
+       9.5
+      ],
+      "b": [
+       2.4,
+       9.5
+      ],
+      "w": 0.14
+     },
+     {
+      "t": "line",
+      "a": [
+       -3,
+       14.6
+      ],
+      "b": [
+       3,
+       14.6
+      ],
+      "w": 0.14
+     },
+     {
+      "t": "line",
+      "a": [
+       -2,
+       0
+      ],
+      "b": [
+       -22,
+       0
+      ],
+      "w": 0.16
+     },
+     {
+      "t": "line",
+      "a": [
+       2,
+       0
+      ],
+      "b": [
+       22,
+       0
+      ],
+      "w": 0.16
+     },
+     {
+      "t": "line",
+      "a": [
+       -22,
+       0
+      ],
+      "b": [
+       -60,
+       0
+      ],
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "a": [
+       22,
+       0
+      ],
+      "b": [
+       60,
+       0
+      ],
+      "w": 1.2
+     },
+     {
+      "t": "line",
+      "a": [
+       0,
+       22
+      ],
+      "b": [
+       0,
+       60
+      ],
+      "w": 1.2
+     }
+    ],
+    "height_in": 2.7
+   },
+   "parts": [
+    {
+     "slot": "host",
+     "name": "Daniel Defense DDM4V7 Pro 18″",
+     "price": 1499.0,
+     "shop": "Northwest Armory",
+     "url": "https://nwarmory.com/product/daniel-defense-ddm4-v7-pro-5.56-18-32rd-mag-ambi-lower-controls",
+     "what": "Hammer-forged, chrome-lined barrel. The next cheapest one in stock is $2,297.",
+     "pin": [
+      0.352,
+      0.525
+     ]
+    },
+    {
+     "slot": "can",
+     "name": "Rugged Razor 556",
+     "price": 653.0,
+     "shop": "Rugged Suppressors",
+     "url": "https://rugged-suppressors.com/product/rugged-razor-556-black",
+     "what": "Cobalt baffles. Locks on and off its brake, which is in the box.",
+     "pin": [
+      0.921,
+      0.373
+     ]
+    },
+    {
+     "slot": "trigger",
+     "name": "LaRue MBT-2S trigger",
+     "price": 114.99,
+     "shop": "BattleHawk Armory",
+     "url": "https://battlehawkarmory.com/product/larue-tactical-ltmbt2s-mbt-2s-black-two-stage-curved-fits-ar10-ar15",
+     "what": "Replaces the factory race trigger, which is easy to fire twice by accident.",
+     "pin": [
+      0.283,
+      0.584
+     ]
+    },
+    {
+     "slot": "optic",
+     "name": "Vortex Strike Eagle 1-8x24",
+     "price": 389.95,
+     "shop": "AR15Discounts",
+     "url": "https://ar15discounts.com/products/vortex-strike-eagle-1-8x24mm-30mm-ebr-8-ffp-rifle-scope-se-1801-black/",
+     "what": "More zoom, and aiming marks that stay true at every setting.",
+     "pin": [
+      0.397,
+      0.122
+     ]
+    },
+    {
+     "slot": "mount",
+     "name": "Vortex Sport 30mm mount",
+     "price": 119.99,
+     "shop": "BattleHawk Armory",
+     "url": "https://battlehawkarmory.com/product/vortex-sport-cantilever-scope-mount-30mm-rings-2-in-offset-matte-black",
+     "what": "Holds the scope at the right height and eye distance.",
+     "pin": [
+      0.327,
+      0.264
+     ]
+    },
+    {
+     "slot": "light",
+     "name": "Streamlight ProTac 2.0 HP",
+     "price": 148.98,
+     "shop": "Kenzie’s Optics",
+     "url": "https://kenziesoptics.com/product/streamlight-protac-2-0-hp-mount-rail",
+     "what": "2,000 lumens. Rechargeable, M-LOK mount in the box.",
+     "pin": [
+      0.713,
+      0.254
+     ]
+    },
+    {
+     "slot": "gas_tube",
+     "name": "BRT EZ-Tune gas tube",
+     "price": 69.95,
+     "shop": "Black River Tactical",
+     "url": "https://blackrivertactical.com/WP/BRT-EZTUNE-Gas-Tube-Configurable-Rifle-p334967178",
+     "what": "Meters the gas for a suppressor. Sold out when checked, so start with an H3 buffer.",
+     "pin": [
+      0.475,
+      0.358
+     ]
+    }
+   ],
+   "prev": "b2500"
+  },
+  {
+   "id": "pierce",
+   "name": "Pierce",
+   "short": "Pierce",
+   "tagline": "A classic Colt with a red dot and magnifier.",
+   "alt": "Colt 16 inch M4 carbine with a SIG ROMEO5 red dot, JULIET3 magnifier and TMP WYLDE 556 S suppressor",
+   "barrel_in": "16",
+   "muzzle_fps": 2690,
+   "moa": 2.0,
+   "moa_note": "An estimate from published Colt 6920 groups of 1 to 2 inches.",
+   "moa_src": [
+    [
+     "MD Creekmore",
+     "https://mdcreekmore.com/colt-m4-carbine-review"
+    ]
+   ],
+   "weight_lb": 8.7,
+   "length_in": 37.0,
+   "optic": {
+    "mags": [
+     1,
+     3
+    ],
+    "plane": "dot",
+    "dot": 2,
+    "dotName": "2 MOA dot",
+    "reticle": [
+     {
+      "t": "dot",
+      "d": 2
+     }
+    ],
+    "height_in": 2.6,
+    "name": "ROMEO5 with JULIET3"
+   },
+   "parts": [
+    {
+     "slot": "host",
+     "name": "Colt CR6920 16″",
+     "price": 1113.19,
+     "shop": "CS Firearms",
+     "url": "https://csfirearms.com/product/colt-cr6920-m4-carbine-5-56-nato-blue-black-rifle-129223",
+     "what": "Chrome-lined barrel. Drawn as a CR6920, so Pierce’s exact Colt may differ.",
+     "pin": [
+      0.359,
+      0.509
+     ]
+    },
+    {
+     "slot": "can",
+     "name": "TMP WYLDE 556 S",
+     "price": 374.25,
+     "shop": "TMP Suppressors",
+     "url": "https://tmpsuppressors.com/products/wylde-5-56-k-copy",
+     "what": "17-4 stainless, made in Mansfield, Texas. Threads straight on.",
+     "pin": [
+      0.907,
+      0.335
+     ]
+    },
+    {
+     "slot": "optic",
+     "name": "SIG ROMEO5 + JULIET3 Micro kit",
+     "price": 269.99,
+     "shop": "SIG Sauer",
+     "url": "https://www.sigsauer.com/romeo5-gen-ii-and-juliet3-micro-combo-kit.html",
+     "what": "Red dot and magnifier together, in one kit.",
+     "pin": [
+      0.376,
+      0.083
+     ]
+    },
+    {
+     "slot": "magnifier",
+     "name": "JULIET3 Micro 3x",
+     "price": 0,
+     "shop": "In the kit",
+     "url": "",
+     "what": "Flips in behind the dot for 3x zoom, and out of the way up close.",
+     "pin": [
+      0.295,
+      0.088
+     ]
+    }
+   ],
+   "pics": "pierce-optic"
+  },
+  {
+   "id": "sean",
+   "name": "Sean",
+   "short": "Sean",
+   "tagline": "The same PSA as Charles, built all the way out.",
+   "alt": "PSA 11.5 inch AR-15 with a red dot, magnifier, light and OCL Polonium suppressor",
+   "barrel_in": "11.5",
+   "muzzle_fps": 2455,
+   "moa": 2.5,
+   "moa_note": "An estimate. The 16″ version of this gun shoots about 3 MOA with cheap ammo.",
+   "moa_src": [
+    [
+     "Pew Pew Tactical",
+     "https://www.pewpewtactical.com/psa-pa-15-vs-sabre-15"
+    ]
+   ],
+   "weight_lb": 8.6,
+   "length_in": 31.7,
+   "optic": {
+    "mags": [
+     1,
+     3
+    ],
+    "plane": "dot",
+    "dot": 2,
+    "dotName": "2 MOA dot",
+    "reticle": [
+     {
+      "t": "dot",
+      "d": 2
+     }
+    ],
+    "height_in": 2.6,
+    "name": "ROMEO5 with JULIET3"
+   },
+   "parts": [
+    {
+     "slot": "host",
+     "name": "PSA PA-15 11.5″",
+     "price": 479.99,
+     "shop": "Palmetto State Armory",
+     "url": "https://palmettostatearmory.com/psa-11-5-carbine-5-56-1-7-nitride-10-5-lightweight-hex-mlok-classic-har-15-pistol-black.html",
+     "what": "Same gun as Charles’s. Everything else on it is upgraded.",
+     "pin": [
+      0.43,
+      0.473
+     ]
+    },
+    {
+     "slot": "can",
+     "name": "OCL Polonium",
+     "price": 532.0,
+     "shop": "Dry Creek Arsenal",
+     "url": "https://drycreekarsenal.com/products/polonium_5_56_blk",
+     "what": "Independently tested, and known for being quiet for its price.",
+     "pin": [
+      0.918,
+      0.325
+     ]
+    },
+    {
+     "slot": "mount",
+     "name": "Rearden Atlas adapter",
+     "price": 85.0,
+     "shop": "Liberty Precision Machine",
+     "url": "https://libertyprecisionmachine.com/collections/muzzle-devices/products/atlas-gen-2",
+     "what": "Goes in the suppressor so it can lock onto the flash hider.",
+     "pin": [
+      0.832,
+      0.325
+     ]
+    },
+    {
+     "slot": "muzzle",
+     "name": "Rearden FHD flash hider",
+     "price": 53.0,
+     "shop": "Double M Defense",
+     "url": "https://doublemdefense.com/product/rearden-fhd-blk-1-2x28",
+     "what": "Stays on the barrel. The suppressor spins onto it."
+    },
+    {
+     "slot": "optic",
+     "name": "SIG ROMEO5 + JULIET3 Micro kit",
+     "price": 269.99,
+     "shop": "SIG Sauer",
+     "url": "https://www.sigsauer.com/romeo5-gen-ii-and-juliet3-micro-combo-kit.html",
+     "what": "Red dot and magnifier together. $21 less than buying them apart.",
+     "pin": [
+      0.435,
+      0.1
+     ]
+    },
+    {
+     "slot": "magnifier",
+     "name": "JULIET3 Micro 3x",
+     "price": 0,
+     "shop": "In the kit",
+     "url": "",
+     "what": "Flips in behind the dot for 3x zoom, and out of the way up close.",
+     "pin": [
+      0.318,
+      0.1
+     ]
+    },
+    {
+     "slot": "light",
+     "name": "SIG FOXTROT-MSR",
+     "price": 129.44,
+     "shop": "BattleHawk Armory",
+     "url": "https://battlehawkarmory.com/product/sig-sauer-foxtrot-msr-full-size-1350-lumen-rifle-mounted-white-light",
+     "what": "1,350 lumens.",
+     "pin": [
+      0.756,
+      0.213
+     ]
+    },
+    {
+     "slot": "charging_handle",
+     "name": "Radian Raptor",
+     "price": 104.95,
+     "shop": "BattleHawk Armory",
+     "url": "https://battlehawkarmory.com/product/radian-weapons-raptor-ar15m16-black-ambidextrous-charging-handle",
+     "what": "Easier to grab, from either side.",
+     "pin": [
+      0.256,
+      0.245
+     ]
+    },
+    {
+     "slot": "selector",
+     "name": "Radian Talon",
+     "price": 64.95,
+     "shop": "The Woods Goods",
+     "url": "https://thewoodsgoods.com/product/radian-talon-45-90-ambi-safety-blk",
+     "what": "Safety lever on both sides with a shorter throw.",
+     "pin": [
+      0.296,
+      0.44
+     ]
+    },
+    {
+     "slot": "grip",
+     "name": "DFCO Kung Fu grip",
+     "price": 18.0,
+     "shop": "US AR Parts",
+     "url": "https://usarparts.com/dfco-kung-fu-grip-black",
+     "what": "Steeper angle that suits a short gun.",
+     "pin": [
+      0.272,
+      0.679
+     ]
+    },
+    {
+     "slot": "foregrip",
+     "name": "DFCO Tiger Claw",
+     "price": 18.99,
+     "shop": "Wild Wild West Arms",
+     "url": "https://wwwarms.com/site/p/die-free-co-tiger-claw-m-lok-angled-foregrip-black-860010992647",
+     "what": "Angled grip to pull the gun into your shoulder.",
+     "pin": [
+      0.699,
+      0.44
+     ]
+    },
+    {
+     "slot": "stock",
+     "name": "Magpul MOE stock",
+     "price": 37.99,
+     "shop": "KyGunCo",
+     "url": "https://kygunco.com/product/magpul-mag400-blk-moe-carbine-stock-mil-spec-black",
+     "what": "Replaces the brace the gun ships with.",
+     "pin": [
+      0.121,
+      0.315
+     ]
+    },
+    {
+     "slot": "rail_cover",
+     "name": "Magpul rail covers",
+     "price": 15.15,
+     "shop": "Palm Beach Gun",
+     "url": "https://palmbeachgun.com/p/magpul-m-lok-rail-cover-type-2-blk-5966",
+     "what": "Keeps your hand off a hot rail.",
+     "pin": [
+      0.635,
+      0.321
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pico",
+   "name": "Pico",
+   "short": "Pico",
+   "tagline": "18″ Daniel Defense, tuned to run suppressed.",
+   "alt": "Daniel Defense DDM4V7 Pro with an EOTech Vudu 1-6x scope and SureFire RC2 suppressor",
+   "barrel_in": "18",
+   "muzzle_fps": 2720,
+   "moa": 0.9,
+   "moa_note": "The NRA’s test stayed under 1 MOA with 69 and 77gr match ammo.",
+   "moa_src": [
+    [
+     "NRA",
+     "https://www.americas1stfreedom.org/content/daniel-defense-ddm4v7-pro-reviewed"
+    ]
+   ],
+   "weight_lb": 10.5,
+   "length_in": 38.0,
+   "optic": {
+    "name": "EOTech Vudu",
+    "mags": [
+     1,
+     3,
+     6
+    ],
+    "plane": "ffp",
+    "unit": "mil",
+    "dot": 1.5,
+    "dotName": "center dot",
+    "reticle": [
+     {
+      "t": "ring",
+      "d": 69.0,
+      "w": 1.86
+     },
+     {
+      "t": "line",
+      "a": [
+       35.4,
+       0
+      ],
+      "b": [
+       44.2,
+       0
+      ],
+      "w": 1.86
+     },
+     {
+      "t": "line",
+      "a": [
+       -44.2,
+       0
+      ],
+      "b": [
+       -35.4,
+       0
+      ],
+      "w": 1.86
+     },
+     {
+      "t": "line",
+      "a": [
+       0,
+       35.4
+      ],
+      "b": [
+       0,
+       44.2
+      ],
+      "w": 1.86
+     },
+     {
+      "t": "line",
+      "a": [
+       0,
+       -44.2
+      ],
+      "b": [
+       0,
+       -35.4
+      ],
+      "w": 1.86
+     },
+     {
+      "t": "ring",
+      "d": 4.0,
+      "w": 0.3,
+      "from": 120,
+      "to": 420
+     },
+     {
+      "t": "dot",
+      "d": 0.44
+     },
+     {
+      "t": "line",
+      "a": [
+       -6,
+       -0.4
+      ],
+      "b": [
+       -6,
+       0.4
+      ],
+      "w": 0.07
+     },
+     {
+      "t": "line",
+      "a": [
+       -4,
+       -0.4
+      ],
+      "b": [
+       -4,
+       0.4
+      ],
+      "w": 0.07
+     },
+     {
+      "t": "line",
+      "a": [
+       4,
+       -0.4
+      ],
+      "b": [
+       4,
+       0.4
+      ],
+      "w": 0.07
+     },
+     {
+      "t": "line",
+      "a": [
+       6,
+       -0.4
+      ],
+      "b": [
+       6,
+       0.4
+      ],
+      "w": 0.07
+     },
+     {
+      "t": "line",
+      "a": [
+       0,
+       2.0
+      ],
+      "b": [
+       0,
+       4.1
+      ],
+      "w": 0.07
+     },
+     {
+      "t": "line",
+      "a": [
+       -0.41,
+       2.0
+      ],
+      "b": [
+       0.41,
+       2.0
+      ],
+      "w": 0.07
+     },
+     {
+      "t": "line",
+      "a": [
+       -0.41,
+       3.0
+      ],
+      "b": [
+       0.41,
+       3.0
+      ],
+      "w": 0.07
+     },
+     {
+      "t": "line",
+      "a": [
+       -0.41,
+       4.1
+      ],
+      "b": [
+       0.41,
+       4.1
+      ],
+      "w": 0.07
+     }
+    ],
+    "height_in": 3.2
+   },
+   "parts": [
+    {
+     "slot": "host",
+     "name": "Daniel Defense DDM4V7 Pro 18″",
+     "price": 1499.0,
+     "shop": "Northwest Armory",
+     "url": "https://nwarmory.com/product/daniel-defense-ddm4-v7-pro-5.56-18-32rd-mag-ambi-lower-controls",
+     "what": "18″ hammer-forged barrel and rifle-length gas. Shoots soft and very straight.",
+     "pin": [
+      0.387,
+      0.542
+     ]
+    },
+    {
+     "slot": "can",
+     "name": "SureFire SOCOM556-RC2",
+     "price": 1169.0,
+     "shop": "Black Ankle Munitions",
+     "url": "https://www.blackanklemunitions.com/products/surefire-socom556-rc2-black",
+     "what": "The suppressor U.S. special operations picked. Locks on in seconds.",
+     "pin": [
+      0.954,
+      0.38
+     ]
+    },
+    {
+     "slot": "muzzle",
+     "name": "SureFire WarComp",
+     "price": 152.0,
+     "shop": "Palm Beach Gun",
+     "url": "https://palmbeachgun.com/p/surefire-warcomp-fh-5-56mm-1-2x28-4625",
+     "what": "Cuts flash and muzzle rise. The suppressor locks onto it.",
+     "pin": [
+      0.855,
+      0.378
+     ]
+    },
+    {
+     "slot": "optic",
+     "name": "EOTech Vudu 1-6x24, SR3",
+     "price": 1032.41,
+     "shop": "KyGunCo",
+     "url": "https://kygunco.com/product/eotech-vdu1-6ffsr3-vudu-1-6x24-ffp-riflescope-sr3-reticle-moa",
+     "what": "Big ring for fast shots up close, hold marks to 600 yards at 6x.",
+     "pin": [
+      0.417,
+      0.126
+     ]
+    },
+    {
+     "slot": "mount",
+     "name": "Reptilia AUS 30mm mount",
+     "price": 332.95,
+     "shop": "Reptilia",
+     "url": "https://reptiliacorp.com/product/aus-mount-30mm-diameter-1-93in-height/",
+     "what": "1.93″ tall, so your head stays up. Sold out when checked.",
+     "pin": [
+      0.35,
+      0.271
+     ]
+    },
+    {
+     "slot": "foregrip",
+     "name": "BCM short vertical grip",
+     "price": 18.99,
+     "shop": "Palmetto State Armory",
+     "url": "https://palmettostatearmory.com/bravo-company-mfg-vertical-grip-for-m-lok-mod-3-compatible-mcmr-handguard-black-vg-mcmr-mod3-bk.html",
+     "what": "Small enough to use as a stop for your hand.",
+     "pin": [
+      0.648,
+      0.554
+     ]
+    },
+    {
+     "slot": "buffer",
+     "name": "H3 buffer",
+     "price": 16.49,
+     "shop": "KM Tactical",
+     "url": "https://kmtactical.net/product/ar-15-h3-carbine-buffer",
+     "what": "Heavier buffer. Softer recoil, less gas in your face.",
+     "pin": [
+      0.087,
+      0.397
+     ]
+    },
+    {
+     "slot": "spring",
+     "name": "Sprinco Blue spring",
+     "price": 19.95,
+     "shop": "Primary Arms",
+     "url": "https://www.primaryarms.com/sprinco-blue-enhanced-power-ar-15-buffer-spring-carbine",
+     "what": "Slows the bolt so the suppressor doesn’t beat up the gun.",
+     "pin": [
+      0.171,
+      0.397
+     ]
+    },
+    {
+     "slot": "gas_tube",
+     "name": "BRT EZ-Tune gas tube",
+     "price": 69.95,
+     "shop": "Black River Tactical",
+     "url": "https://blackrivertactical.com/WP/BRT-EZTUNE-Gas-Tube-Configurable-Rifle-p334967178",
+     "what": "Meters the gas for a suppressor instead of a bare muzzle.",
+     "pin": [
+      0.556,
+      0.38
+     ]
+    }
+   ],
+   "pics": "pico-mount"
+  }
+ ]
+}

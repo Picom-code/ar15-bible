@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>Pico’s AR15 Bible</title>
+<meta name="description" content="Eight real AR-15 builds, from under $1,000 to $3,000 and up. What to buy, what it costs, what gets better at each step and how it should shoot.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pico’s AR15 Bible">
+<meta property="og:description" content="Eight AR-15 builds, $1,000 to $3,000 and up. Parts, prices and how they shoot.">
+<meta property="og:url" content="https://picom-code.github.io/ar15-bible/">
+<meta property="og:image" content="https://picom-code.github.io/ar15-bible/img/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32'/%3E%3Cpath d='M16 4v9M16 19v9M4 16h9M19 16h9' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-phosphor="white">
+<a class="skip" href="#build">Skip to the build</a>
+<header class="top">
+  <a class="brand" href="#">Pico’s AR15 Bible</a>
+  <nav class="views" role="tablist" aria-label="Views">
+    <button role="tab" id="tab-build" aria-controls="view-build" data-view="build">Build</button>
+    <button role="tab" id="tab-range" aria-controls="view-range" data-view="range">Range</button>
+    <button role="tab" id="tab-compare" aria-controls="view-compare" data-view="compare">Compare</button>
+  </nav>
+  <div class="phosphor" role="group" aria-label="Picture style">
+    <button data-phosphor="white">White</button><button data-phosphor="blue">Blue</button><button data-phosphor="ascii">ASCII</button><button data-phosphor="photo">Photo</button>
+  </div>
+</header>
+
+<div class="app">
+  <aside class="ladder" aria-label="Builds">
+    <h2>Budget</h2><div id="ladder-budget" class="rungs"></div>
+    <h2>Proven</h2><div id="ladder-proven" class="rungs"></div>
+  </aside>
+
+  <main id="build" tabindex="-1">
+    <section id="view-build" class="view" role="tabpanel" aria-labelledby="tab-build">
+      <div class="stage" id="stage">
+        <div class="stage-head">
+          <div><h1 id="name"></h1><p id="tagline"></p></div>
+          <div class="price"><strong id="total"></strong><span id="total-note"></span></div>
+        </div>
+        <div class="gun" id="gun">
+          <div class="gun-box" id="gun-box"><img id="gun-img" alt=""><div class="tint" aria-hidden="true"></div><div class="scan" aria-hidden="true"></div><canvas id="glyphs" aria-hidden="true"></canvas><div id="pins"></div></div>
+        </div>
+        <button class="flip" id="flip" aria-label="Show the other side"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h15l-4-4M20 16H5l4 4"/></svg></button>
+        <p class="render-note" id="render-note"></p>
+      </div>
+      <div class="sheet">
+        <div class="parts"><div class="parts-head"><h2 id="parts-title">Parts</h2><span id="parts-sub"></span></div><ol id="parts"></ol></div>
+        <div class="stats" aria-labelledby="stats-title"><div class="parts-head"><h2 id="stats-title">Stats</h2><span id="stats-sub"></span></div><div id="stats"></div><button class="to-range" data-view="range">See it at the range <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+      </div>
+    </section>
+
+    <section id="view-range" class="view" role="tabpanel" aria-labelledby="tab-range" hidden>
+      <div class="range-head"><div><h1 id="range-name"></h1><p id="range-verdict" aria-live="polite"></p></div><div class="yards"><strong id="yards"></strong><span>yards</span></div></div>
+      <div class="scopes">
+        <figure><div class="scope-wrap"><canvas id="target" width="900" height="900" role="img"></canvas></div><figcaption id="target-cap"></figcaption></figure>
+        <figure><div class="scope-wrap"><canvas id="optic" width="900" height="900" role="img"></canvas><div class="zoom" id="zoom" role="group" aria-label="Magnification"></div></div><figcaption id="optic-cap"></figcaption></figure>
+      </div>
+      <div class="drag"><div class="track"><input type="range" id="distance" min="25" max="600" step="5" value="100" aria-label="Distance to target in yards"><i id="eff-mark" aria-hidden="true"><b></b></i></div><div class="ticks" aria-hidden="true" id="ticks"></div></div>
+      <dl class="readout" id="readout"></dl>
+    </section>
+
+    <section id="view-compare" class="view" role="tabpanel" aria-labelledby="tab-compare" hidden>
+      <div class="range-head"><div><h1>All builds</h1></div><div class="sorts" id="sorts" role="group" aria-label="Sort by"></div></div>
+      <div id="bars"></div>
+      <div class="curve"><h2>Bullet speed over distance</h2><div id="curve"></div></div>
+    </section>
+  </main>
+</div>
+<footer><p id="foot"></p></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
