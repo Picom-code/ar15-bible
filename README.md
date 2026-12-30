@@ -2,7 +2,7 @@
 
 **https://picom-code.github.io/ar15-bible/**
 
-Eight AR-15 builds as spec sheets: five budgets from $1,000 to $3,000, and four guns that already exist (Charles, Pierce, Sean, Pico). Charles's gun is also the $1,000 build. Each one has a picture, parts with prices and links, what got upgraded from the budget below, and expected performance with 77gr OTM.
+Nine AR-15 builds as spec sheets: five budgets from $1,000 to $3,000, and five guns that belong to real people (Charles, Pierce, Sean, Shep, Pico). Charles's gun is also the $1,000 build. Each one has a picture, parts with prices and links, what got upgraded from the budget below, and expected performance with 77gr OTM.
 
 `site/` is the whole website. It loads nothing from other servers, and pushing to `main` publishes it.
 

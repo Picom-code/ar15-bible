@@ -12,7 +12,7 @@ import ballistics as bl
 SRC = Path(__file__).resolve().parent; ROOT = SRC.parent; SITE = ROOT / 'site'; IMG = SITE / 'img'; IMG.mkdir(parents=True, exist_ok=True)
 RAMP = " .`:-=+*oxO#%@"; COLS = 150; STEP = 25
 LABELS = dict(host='Gun', can='Suppressor', mount='Mount', optic='Optic', magnifier='Magnifier', light='Light', charging_handle='Charging handle', selector='Safety',
-              trigger='Trigger', grip='Grip', foregrip='Foregrip', stock='Stock', rail_cover='Rail covers', gas_tube='Gas tube', buffer='Buffer', spring='Spring', muzzle='Muzzle device')
+              trigger='Trigger', grip='Grip', foregrip='Foregrip', stock='Stock', rail_cover='Rail covers', gas_tube='Gas tube', buffer='Buffer', spring='Spring', muzzle='Muzzle device', lower='Lower', bolt='Bolt carrier')
 
 PICS = {b['id']: b.get('pics', b['id']) for b in json.loads((SRC / 'builds.json').read_text(encoding='utf8'))['builds']}
 
@@ -58,7 +58,7 @@ def main():
         speed = bl.distance_at(rows, rule['floor_fps']); group = rule['circle_in'] / (b['moa'] * 1.047) * 100
         prev = by.get(b.get('prev')); old = {p['slot']: p for p in prev['parts']} if prev else {}; parts = []
         for p in b['parts']:
-            q = dict(slot=p['slot'], label=LABELS[p['slot']], name=p['name'], price=p.get('price') or 0, shop=p.get('shop', ''), url=p.get('url', ''), what=p.get('what', ''))
+            q = dict(slot=p['slot'], label=p.get('label', LABELS[p['slot']]), name=p['name'], price=p.get('price') or 0, shop=p.get('shop', ''), url=p.get('url', ''), what=p.get('what', ''))
             if p.get('pin'): q['pin'] = p['pin']
             if prev and p['slot'] not in old: q['change'] = 'new'
             elif prev and old[p['slot']]['name'] != p['name']: q.update(change='up', was=old[p['slot']]['name'])

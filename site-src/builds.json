@@ -52,6 +52,11 @@
    "note": "PSA 11.5″"
   },
   {
+   "label": "Shep",
+   "build": "shep",
+   "note": "BCM 11.5″"
+  },
+  {
    "label": "Pico",
    "build": "pico",
    "note": "Daniel Defense 18″"
@@ -1322,6 +1327,157 @@
      "pin": [
       0.635,
       0.321
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shep",
+   "name": "Shep",
+   "short": "Shep",
+   "tagline": "BCM upper on a PSA lower, set up for an RC2.",
+   "alt": "BCM 11.5 inch AR-15 with a SIG ROMEO5 red dot, JULIET3 magnifier, SureFire SOCOM556-RC2 suppressor and an angled foregrip",
+   "barrel_in": "11.5",
+   "muzzle_fps": 2455,
+   "moa": 1.8,
+   "moa_note": "An estimate. Owners report just under 2 MOA from BCM’s 11.5″ uppers.",
+   "moa_src": [
+    [
+     "Primary & Secondary",
+     "https://primaryandsecondary.com/forum/index.php?threads/bravo-company-mfg-bcm-accuracy-issues.9041/"
+    ],
+    [
+     "Bone Frog",
+     "https://www.bonefrogammunition.com/products/5-56-77gr-bone-frog-ammunition-sierra-tipped-matchking-tmk"
+    ]
+   ],
+   "weight_lb": 8.1,
+   "length_in": 32.3,
+   "optic": {
+    "mags": [
+     1,
+     3
+    ],
+    "plane": "dot",
+    "dot": 2,
+    "dotName": "2 MOA dot",
+    "reticle": [
+     {
+      "t": "dot",
+      "d": 2
+     }
+    ],
+    "height_in": 2.6,
+    "name": "ROMEO5 with JULIET3"
+   },
+   "parts": [
+    {
+     "slot": "host",
+     "name": "BCM 11.5″ upper",
+     "price": 775.35,
+     "shop": "Bravo Company",
+     "url": "https://bravocompanyusa.com/bcm-standard-11-5-carbine-upper-receiver-group-w-bcm-mcmr-10-handguard/",
+     "what": "Chrome-lined barrel and a 10″ free-float rail. Sold out when checked.",
+     "label": "Upper",
+     "pin": [
+      0.318,
+      0.311
+     ]
+    },
+    {
+     "slot": "lower",
+     "name": "PSA MOE EPT lower",
+     "price": 219.99,
+     "shop": "Palmetto State Armory",
+     "url": "https://palmettostatearmory.com/psa-ar15-complete-moe-ept-sba5-lower-black.html",
+     "what": "Magpul grip, SBA5 brace and a polished trigger.",
+     "pin": [
+      0.306,
+      0.454
+     ]
+    },
+    {
+     "slot": "can",
+     "name": "SureFire SOCOM556-RC2",
+     "price": 1169.0,
+     "shop": "Black Ankle Munitions",
+     "url": "https://www.blackanklemunitions.com/products/surefire-socom556-rc2-black",
+     "what": "Not on the gun yet. Locks onto the WarComp in seconds.",
+     "pin": [
+      0.904,
+      0.332
+     ]
+    },
+    {
+     "slot": "muzzle",
+     "name": "SureFire WarComp",
+     "price": 152.0,
+     "shop": "Palm Beach Gun",
+     "url": "https://palmbeachgun.com/p/surefire-warcomp-fh-5-56mm-1-2x28-4625",
+     "what": "Already on the barrel, ready for the RC2.",
+     "pin": [
+      0.812,
+      0.332
+     ]
+    },
+    {
+     "slot": "optic",
+     "name": "SIG ROMEO5 + JULIET3 Micro kit",
+     "price": 269.99,
+     "shop": "SIG Sauer",
+     "url": "https://www.sigsauer.com/romeo5-gen-ii-and-juliet3-micro-combo-kit.html",
+     "what": "Red dot and magnifier together, in one kit.",
+     "pin": [
+      0.421,
+      0.088
+     ]
+    },
+    {
+     "slot": "magnifier",
+     "name": "JULIET3 Micro 3x",
+     "price": 0,
+     "shop": "In the kit",
+     "url": "",
+     "what": "Flips in behind the dot for 3x zoom, and out of the way up close.",
+     "pin": [
+      0.311,
+      0.088
+     ]
+    },
+    {
+     "slot": "bolt",
+     "name": "BCM bolt carrier group",
+     "price": 0,
+     "shop": "Free with the upper",
+     "url": "https://bravocompanyusa.com/bcm-bolt-carrier-group-mpi-auto/",
+     "what": "Pressure tested, with a properly staked gas key.",
+     "pin": [
+      0.407,
+      0.32
+     ]
+    },
+    {
+     "slot": "charging_handle",
+     "name": "BCM MK2 ambi, large latch",
+     "price": 89.95,
+     "shop": "KyGunCo",
+     "url": "https://kygunco.com/product/bravo-company-mk2-charging-handle-large-latch-mil-spec-ar15-ambi",
+     "what": "Big latches, easy to grab with either hand.",
+     "pin": [
+      0.255,
+      0.244
+     ]
+    },
+    {
+     "slot": "foregrip",
+     "name": "Magpul M-LOK AFG",
+     "price": 16.99,
+     "shop": "KyGunCo",
+     "url": "https://kygunco.com/product/magpul-mag598-blk-m-lok-afg-angled-fore-grip-black",
+     "what": "Angled grip to pull the gun into your shoulder.",
+     "pin": [
+      0.678,
+      0.426
      ]
     }
    ]

@@ -14,7 +14,7 @@ ok(all(p['url'].startswith('https://') and p['price'] > 0 for b in B.values() fo
 ok(all((SITE / b['img'][s][k]).stat().st_size > 5000 for b in B.values() for s in 'rl' for k in ('photo', 'raster')), 'every picture exists, both sides')
 if FINAL:
     ok(list(r['label'] for r in data['budget']) == ['$1,000', '$1,500', '$2,000', '$2,500', '$3,000'], 'five budget steps')
-    ok([r['label'] for r in data['proven']] == ['Charles', 'Pierce', 'Sean', 'Pico'], 'four proven builds')
+    ok([r['label'] for r in data['proven']] == ['Charles', 'Pierce', 'Sean', 'Shep', 'Pico'], 'five proven builds')
     cap = {'$1,000': 1000, '$1,500': 1500, '$2,000': 2000, '$2,500': 2500, '$3,000': 3000}
     ok(all(B[r['build']]['total'] <= cap[r['label']] for r in data['budget']), 'every budget build is at or under its budget')
     ok(all(any(p.get('change') for p in B[r['build']]['parts']) for r in data['budget'][1:]), 'every budget step shows what got upgraded')
@@ -38,6 +38,7 @@ with sync_playwright() as p:
         fit = t.evaluate("(()=>{const g=document.querySelector('#gun-img').getBoundingClientRect(),s=document.querySelector('#stage').getBoundingClientRect(),l=[...document.querySelectorAll('.stat')].pop().getBoundingClientRect();return [g.top-s.top,s.bottom-g.bottom,900-l.bottom,g.left-s.left,s.right-g.right].map(Math.round)})()")
         assert min(fit) >= 0, (b['id'], 'gun clipped or stats below the fold', fit)
     ok(True, 'every build opens with its own price, parts, upgrades and picture, nothing clipped, stats on the first screen')
+    ok(L('.rung').last.evaluate('e=>e.getBoundingClientRect().bottom+scrollY') <= 900, 'the whole build list fits the first screen')
     a = L('#gun-img').get_attribute('src'); L('#flip').click(); ok(a != L('#gun-img').get_attribute('src'), 'the gun flips to its other side'); L('#flip').click()
     for look in ('blue', 'ascii', 'photo', 'white'): L(f'.phosphor [data-phosphor={look}]').click(); expect(L('body')).to_have_attribute('data-phosphor', look)
     ok(True, 'white, blue, ASCII and photo views')
@@ -70,6 +71,7 @@ with sync_playwright() as p:
             L('#zoom button').first.click(); z = pix('optic'); L('#zoom button').last.click(); assert z != pix('optic'), b['id']
     L('.views [data-view=compare]').click(); expect(L('.bar')).to_have_count(len(B))
     for k in ('eff', 'moa', 'lb', 'len', 'total'): L(f'[data-sort={k}]').click(); expect(L(f'[data-sort={k}]')).to_have_attribute('aria-pressed', 'true')
+    out = t.evaluate("(()=>{const r=document.querySelector('#curve svg').getBoundingClientRect().right;return [...document.querySelectorAll('#curve text')].filter(e=>e.getBoundingClientRect().right>r+1).map(e=>e.textContent)})()"); ok(not out, f'speed chart labels are complete {out}')
     names = t.evaluate("[...document.querySelectorAll('.bar')].map(e=>e.dataset.build)"); ok(names == [b['id'] for b in sorted(B.values(), key=lambda b: b['total'])], 'compare sorts by price')
     ok(all(r['label'] in ' '.join(L('.bar b').all_inner_texts()) for r in data['budget'] + data['proven']), 'compare names every budget and every person')
     L('.bar').last.click(); ok(L('#view-build').is_visible(), 'a compare row opens that build')
