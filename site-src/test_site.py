@@ -15,6 +15,8 @@ ok(all((SITE / b['img'][s][k]).stat().st_size > 5000 for b in B.values() for s i
 if FINAL:
     ok(list(r['label'] for r in data['budget']) == ['$1,000', '$1,500', '$2,000', '$2,500', '$3,000'], 'five budget steps')
     ok([r['label'] for r in data['proven']] == ['Charles', 'Pierce', 'Sean', 'Shep', 'Pico'], 'five proven builds')
+    word = {8: 'Eight', 9: 'Nine', 10: 'Ten', 11: 'Eleven', 12: 'Twelve'}[len(data['builds'])]; src = Path(__file__).resolve().parent; stale = [n for n in ('site/index.html', 'site-src/preview.py') if f'{word} ' not in (src.parent / n).read_text(encoding='utf8')]
+    ok(not stale and (src.parent / 'site/img/preview.png').stat().st_mtime >= (src / 'preview.py').stat().st_mtime, f'the build count is right in the page text and the share picture {stale}')
     cap = {'$1,000': 1000, '$1,500': 1500, '$2,000': 2000, '$2,500': 2500, '$3,000': 3000}
     ok(all(B[r['build']]['total'] <= cap[r['label']] for r in data['budget']), 'every budget build is at or under its budget')
     ok(all(any(p.get('change') for p in B[r['build']]['parts']) for r in data['budget'][1:]), 'every budget step shows what got upgraded')
