@@ -92,5 +92,10 @@ with sync_playwright() as p:
     ok(True, 'phone: all budgets visible, target and distance bar on one screen, buttons big enough, markers tappable, chart readable')
     f = page(viewport={'width': 1280, 'height': 800}, reduced_motion='reduce'); f.goto((SITE / 'index.html').as_uri()); expect(f.locator('#name')).to_have_text(B[data['first']]['name']); ok(f.locator('.part').count() > 0, 'opens straight from the folder too')
     m = page(viewport={'width': 1280, 'height': 800}); m.goto(url); m.wait_for_timeout(1300); ok(m.evaluate("document.querySelector('#gun-img').style.clipPath") == '', 'the picture finishes decoding')
+    ink = "(()=>[...document.querySelectorAll('canvas')].filter(c=>c.width&&c.getBoundingClientRect().width).every(c=>getComputedStyle(c).visibility==='visible'&&c.getContext('2d').getImageData(0,0,c.width,c.height).data.some(v=>v>0)))()"
+    for part in ('', '/range'):
+        z = page(viewport={'width': 1280, 'height': 800}, reduced_motion='reduce'); z.goto(f"{url}#{data['first']}{part}"); z.wait_for_timeout(500); assert z.evaluate(ink), 'nothing drawn'
+        br.new_browser_cdp_session().send('Browser.crashGpuProcess'); z.wait_for_timeout(1500); assert z.evaluate(ink), ('blank after a graphics reset', part)
+    ok(True, 'the gun and the target come back after a graphics reset')
     br.close()
 ok(not errors, f'no errors or outside requests {errors[:3]}'); print('PASS', len(done))

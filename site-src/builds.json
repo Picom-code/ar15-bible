@@ -106,7 +106,7 @@
      "url": "https://palmettostatearmory.com/psa-11-5-carbine-5-56-1-7-nitride-10-5-lightweight-hex-mlok-classic-har-15-pistol-black.html",
      "what": "Short, light and complete out of the box. Nitride barrel, free-float rail.",
      "pin": [
-      0.37,
+      0.365,
       0.42
      ]
     },
@@ -118,7 +118,7 @@
      "url": "https://botach.com/bushmaster-muta-ii-bm-5-56-direct-thread-suppressor/",
      "what": "3D-printed Inconel. Threads straight onto the barrel, no mount to buy.",
      "pin": [
-      0.918,
+      0.914,
       0.33
      ]
     },
@@ -130,7 +130,7 @@
      "url": "https://www.bereli.com/sig-romeo5-gen-ii/",
      "what": "Red dot. Put the dot on the target and shoot, both eyes open.",
      "pin": [
-      0.432,
+      0.426,
       0.09
      ]
     }
@@ -157,7 +157,7 @@
     ]
    ],
    "weight_lb": 9.8,
-   "length_in": 36.8,
+   "length_in": 37.1,
    "optic": {
     "name": "SIG TANGO-MSR",
     "mags": [
@@ -301,7 +301,7 @@
      "url": "https://fortthompson.com/ruger-harrier-magpul-5-56-nato-16-1-semi-automatic-rifle",
      "what": "Longer barrel, softer mid-length gas, Magpul stock and grip.",
      "pin": [
-      0.384,
+      0.379,
       0.513
      ]
     },
@@ -313,7 +313,7 @@
      "url": "https://drycreekarsenal.com/products/polonium_5_56_blk",
      "what": "Independently tested, and known for being quiet for its price.",
      "pin": [
-      0.928,
+      0.927,
       0.383
      ]
     },
@@ -325,7 +325,7 @@
      "url": "https://battlehawkarmory.com/product/sig-sauer-tango-msr-1-6x24mm-sfp-riflescope-illuminated-msr-bdc-6-reticle-alpha-msr-mount-black",
      "what": "1x up close, 6x for distance. Mount and throw lever in the box.",
      "pin": [
-      0.439,
+      0.434,
       0.161
      ]
     },
@@ -337,7 +337,7 @@
      "url": "https://apexordnance.com/product/streamlight-pro-tac-railmount-hl-x-weapon-mounted-light",
      "what": "1,000 lumens with a pressure switch and M-LOK mount in the box.",
      "pin": [
-      0.757,
+      0.748,
       0.334
      ]
     },
@@ -349,7 +349,7 @@
      "url": "https://kmtactical.net/product/ar-15-h3-carbine-buffer",
      "what": "Heavier buffer. Softer recoil, less gas in your face.",
      "pin": [
-      0.121,
+      0.12,
       0.378
      ]
     }
@@ -517,7 +517,7 @@
      "url": "https://kygunco.com/product/iwi-israel-weapon-industries-z15tac16-zion-z-15-5.56-nato-tactical-16-30rd-bravo-b5",
      "what": "Heavier barrel, 15″ free-float rail, B5 stock and grip.",
      "pin": [
-      0.386,
+      0.381,
       0.522
      ]
     },
@@ -529,7 +529,7 @@
      "url": "https://drycreekarsenal.com/products/polonium_5_56_blk",
      "what": "Independently tested, and known for being quiet for its price.",
      "pin": [
-      0.924,
+      0.923,
       0.388
      ]
     },
@@ -541,7 +541,7 @@
      "url": "https://battlehawkarmory.com/product/larue-tactical-ltmbt2s-mbt-2s-black-two-stage-curved-fits-ar10-ar15",
      "what": "Two-stage, 4.5 pounds. A light first pull, then a clean break.",
      "pin": [
-      0.309,
+      0.305,
       0.575
      ]
     },
@@ -553,7 +553,7 @@
      "url": "https://battlehawkarmory.com/product/sig-sauer-tango-msr-1-6x24mm-sfp-riflescope-illuminated-msr-bdc-6-reticle-alpha-msr-mount-black",
      "what": "1x up close, 6x for distance. Mount and throw lever in the box.",
      "pin": [
-      0.442,
+      0.436,
       0.158
      ]
     },
@@ -565,7 +565,7 @@
      "url": "https://kenziesoptics.com/product/streamlight-protac-2-0-hp-mount-rail",
      "what": "2,000 lumens. Rechargeable, M-LOK mount in the box.",
      "pin": [
-      0.761,
+      0.75,
       0.345
      ]
     },
@@ -577,7 +577,7 @@
      "url": "https://kmtactical.net/product/ar-15-h3-carbine-buffer",
      "what": "Heavier buffer. Softer recoil, less gas in your face.",
      "pin": [
-      0.132,
+      0.13,
       0.405
      ]
     }
@@ -827,7 +827,7 @@
     ]
    ],
    "weight_lb": 10.7,
-   "length_in": 38.0,
+   "length_in": 39.0,
    "optic": {
     "name": "Vortex Strike Eagle",
     "mags": [
@@ -975,7 +975,7 @@
      "url": "https://nwarmory.com/product/daniel-defense-ddm4-v7-pro-5.56-18-32rd-mag-ambi-lower-controls",
      "what": "Hammer-forged, chrome-lined barrel. The next cheapest one in stock is $2,297.",
      "pin": [
-      0.352,
+      0.344,
       0.525
      ]
     },
@@ -987,7 +987,7 @@
      "url": "https://rugged-suppressors.com/product/rugged-razor-556-black",
      "what": "Cobalt baffles. Locks on and off its brake, which is in the box.",
      "pin": [
-      0.921,
+      0.905,
       0.373
      ]
     },
@@ -999,7 +999,7 @@
      "url": "https://battlehawkarmory.com/product/larue-tactical-ltmbt2s-mbt-2s-black-two-stage-curved-fits-ar10-ar15",
      "what": "Replaces the factory race trigger, which is easy to fire twice by accident.",
      "pin": [
-      0.283,
+      0.277,
       0.584
      ]
     },
@@ -1011,7 +1011,7 @@
      "url": "https://ar15discounts.com/products/vortex-strike-eagle-1-8x24mm-30mm-ebr-8-ffp-rifle-scope-se-1801-black/",
      "what": "More zoom, and aiming marks that stay true at every setting.",
      "pin": [
-      0.397,
+      0.388,
       0.122
      ]
     },
@@ -1023,7 +1023,7 @@
      "url": "https://battlehawkarmory.com/product/vortex-sport-cantilever-scope-mount-30mm-rings-2-in-offset-matte-black",
      "what": "Holds the scope at the right height and eye distance.",
      "pin": [
-      0.327,
+      0.32,
       0.264
      ]
     },
@@ -1035,7 +1035,7 @@
      "url": "https://kenziesoptics.com/product/streamlight-protac-2-0-hp-mount-rail",
      "what": "2,000 lumens. Rechargeable, M-LOK mount in the box.",
      "pin": [
-      0.713,
+      0.697,
       0.254
      ]
     },
@@ -1047,7 +1047,7 @@
      "url": "https://blackrivertactical.com/WP/BRT-EZTUNE-Gas-Tube-Configurable-Rifle-p334967178",
      "what": "Meters the gas for a suppressor. Sold out when checked, so start with an H3 buffer.",
      "pin": [
-      0.475,
+      0.464,
       0.358
      ]
     }
@@ -1185,7 +1185,7 @@
      "url": "https://palmettostatearmory.com/psa-11-5-carbine-5-56-1-7-nitride-10-5-lightweight-hex-mlok-classic-har-15-pistol-black.html",
      "what": "Same gun as Charles’s. Everything else on it is upgraded.",
      "pin": [
-      0.43,
+      0.417,
       0.473
      ]
     },
@@ -1209,7 +1209,7 @@
      "url": "https://libertyprecisionmachine.com/collections/muzzle-devices/products/atlas-gen-2",
      "what": "Goes in the suppressor so it can lock onto the flash hider.",
      "pin": [
-      0.832,
+      0.807,
       0.325
      ]
     },
@@ -1229,7 +1229,7 @@
      "url": "https://www.sigsauer.com/romeo5-gen-ii-and-juliet3-micro-combo-kit.html",
      "what": "Red dot and magnifier together. $21 less than buying them apart.",
      "pin": [
-      0.435,
+      0.422,
       0.1
      ]
     },
@@ -1241,7 +1241,7 @@
      "url": "",
      "what": "Flips in behind the dot for 3x zoom, and out of the way up close.",
      "pin": [
-      0.318,
+      0.309,
       0.1
      ]
     },
@@ -1253,7 +1253,7 @@
      "url": "https://battlehawkarmory.com/product/sig-sauer-foxtrot-msr-full-size-1350-lumen-rifle-mounted-white-light",
      "what": "1,350 lumens.",
      "pin": [
-      0.756,
+      0.734,
       0.213
      ]
     },
@@ -1265,7 +1265,7 @@
      "url": "https://battlehawkarmory.com/product/radian-weapons-raptor-ar15m16-black-ambidextrous-charging-handle",
      "what": "Easier to grab, from either side.",
      "pin": [
-      0.256,
+      0.248,
       0.245
      ]
     },
@@ -1277,7 +1277,7 @@
      "url": "https://thewoodsgoods.com/product/radian-talon-45-90-ambi-safety-blk",
      "what": "Safety lever on both sides with a shorter throw.",
      "pin": [
-      0.296,
+      0.287,
       0.44
      ]
     },
@@ -1289,7 +1289,7 @@
      "url": "https://usarparts.com/dfco-kung-fu-grip-black",
      "what": "Steeper angle that suits a short gun.",
      "pin": [
-      0.272,
+      0.264,
       0.679
      ]
     },
@@ -1301,7 +1301,7 @@
      "url": "https://wwwarms.com/site/p/die-free-co-tiger-claw-m-lok-angled-foregrip-black-860010992647",
      "what": "Angled grip to pull the gun into your shoulder.",
      "pin": [
-      0.699,
+      0.678,
       0.44
      ]
     },
@@ -1313,7 +1313,7 @@
      "url": "https://kygunco.com/product/magpul-mag400-blk-moe-carbine-stock-mil-spec-black",
      "what": "Replaces the brace the gun ships with.",
      "pin": [
-      0.121,
+      0.117,
       0.315
      ]
     },
@@ -1325,7 +1325,7 @@
      "url": "https://palmbeachgun.com/p/magpul-m-lok-rail-cover-type-2-blk-5966",
      "what": "Keeps your hand off a hot rail.",
      "pin": [
-      0.635,
+      0.616,
       0.321
      ]
     }
@@ -1499,7 +1499,7 @@
     ]
    ],
    "weight_lb": 10.3,
-   "length_in": 38.0,
+   "length_in": 39.0,
    "optic": {
     "name": "EOTech Vudu",
     "mags": [
@@ -1684,7 +1684,7 @@
      "url": "https://nwarmory.com/product/daniel-defense-ddm4-v7-pro-5.56-18-32rd-mag-ambi-lower-controls",
      "what": "18″ hammer-forged barrel and rifle-length gas. Shoots soft and very straight.",
      "pin": [
-      0.387,
+      0.362,
       0.542
      ]
     },
@@ -1696,7 +1696,7 @@
      "url": "https://www.blackanklemunitions.com/products/surefire-socom556-rc2-black",
      "what": "The suppressor U.S. special operations picked. Locks on in seconds.",
      "pin": [
-      0.954,
+      0.956,
       0.38
      ]
     },
@@ -1708,7 +1708,7 @@
      "url": "https://palmbeachgun.com/p/surefire-warcomp-fh-5-56mm-1-2x28-4625",
      "what": "Cuts flash and muzzle rise. The suppressor locks onto it.",
      "pin": [
-      0.855,
+      0.842,
       0.378
      ]
     },
@@ -1720,7 +1720,7 @@
      "url": "https://kygunco.com/product/eotech-vdu1-6ffsr3-vudu-1-6x24-ffp-riflescope-sr3-reticle-moa",
      "what": "Big ring for fast shots up close, hold marks to 600 yards at 6x.",
      "pin": [
-      0.417,
+      0.39,
       0.126
      ]
     },
@@ -1732,7 +1732,7 @@
      "url": "https://reptiliacorp.com/product/aus-mount-30mm-diameter-1-93in-height/",
      "what": "1.93″ tall, so your head stays up. Sold out when checked.",
      "pin": [
-      0.35,
+      0.327,
       0.271
      ]
     },
@@ -1744,7 +1744,7 @@
      "url": "https://palmettostatearmory.com/bravo-company-mfg-vertical-grip-for-m-lok-mod-3-compatible-mcmr-handguard-black-vg-mcmr-mod3-bk.html",
      "what": "Small enough to use as a stop for your hand.",
      "pin": [
-      0.648,
+      0.606,
       0.554
      ]
     },
@@ -1756,7 +1756,7 @@
      "url": "https://kmtactical.net/product/ar-15-h3-carbine-buffer",
      "what": "Heavier buffer. Softer recoil, less gas in your face.",
      "pin": [
-      0.087,
+      0.081,
       0.397
      ]
     },
@@ -1768,7 +1768,7 @@
      "url": "https://www.primaryarms.com/sprinco-blue-enhanced-power-ar-15-buffer-spring-carbine",
      "what": "Slows the bolt so the suppressor doesn’t beat up the gun.",
      "pin": [
-      0.171,
+      0.16,
       0.397
      ]
     },
@@ -1780,7 +1780,7 @@
      "url": "https://blackrivertactical.com/WP/BRT-EZTUNE-Gas-Tube-Configurable-Rifle-p334967178",
      "what": "Meters the gas for a suppressor instead of a bare muzzle.",
      "pin": [
-      0.556,
+      0.52,
       0.38
      ]
     }

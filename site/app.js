@@ -221,6 +221,11 @@ document.addEventListener('keydown', e => {
   if (v && /^Arrow(Left|Right)$/.test(e.key)) { const l = $$('.views button'), n = l[(l.indexOf(e.target) + (e.key === 'ArrowRight' ? 1 : l.length - 1)) % l.length]; show({view: n.dataset.view}); n.focus(); }
 });
 let wait; addEventListener('resize', () => { clearTimeout(wait); wait = setTimeout(() => { if (S.view === 'build') { sizeGun(); decode(cur().img[S.side].ascii); } else if (S.view === 'compare') drawCompare(); }, 160); });
+// When a graphics driver resets, Chrome covers each canvas with a white box and forgets what was drawn. Hide it, then draw it again.
+['glyphs', 'target', 'optic'].forEach(id => {
+  const c = $('#' + id); c.addEventListener('contextlost', () => { c.style.visibility = 'hidden'; if (id === 'glyphs') { cancelAnimationFrame(raf); $('#gun-img').style.clipPath = ''; $('#gun-img').style.opacity = 1; } });
+  c.addEventListener('contextrestored', () => { c.style.visibility = ''; if (S.view === 'range') drawRange(); else if (S.view === 'build' && id === 'glyphs') decode(cur().img[S.side].ascii); });
+});
 addEventListener('hashchange', fromHash);
 $('.skip').addEventListener('click', e => { e.preventDefault(); $('#build').focus(); scrollTo(0, 0); });
 $('#ticks').innerHTML = [25, 100, 200, 300, 400, 500, 600].map(v => `<span style="left:calc(8px + (100% - 16px) * ${(v - MIN_YD) / (MAX_YD - MIN_YD)})">${v}</span>`).join('');
